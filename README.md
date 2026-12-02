@@ -9,7 +9,7 @@
 [![Legal Compliance](https://img.shields.io/badge/Compliance-Legal%20Disclaimer%20%26%2018%2B-emerald.svg)](LEGAL_DISCLAIMER.md)
 
 > 🌐 **Live Web App:** [https://thieucong98.github.io/vietnam-lottery-hub/](https://thieucong98.github.io/vietnam-lottery-hub/)  
-> 🔄 **Cập nhật dữ liệu tự động lần cuối:** 02/12/2026 09:02:20 (Giờ Việt Nam)  
+> 🔄 **Cập nhật dữ liệu tự động lần cuối:** 02/12/2026 11:37:30 (Giờ Việt Nam)  
 > 📊 **Nguồn dữ liệu:** Cào tự động và lưu trữ lịch sử hơn 20 năm (2005 - nay) từ Hội đồng Xổ số Kiến thiết & Vietlott.
 
 ---
@@ -80,11 +80,11 @@ Giám sát 20 bóng số Keno mỗi kỳ, Bàn cờ nhiệt phân tích vùng n�
 
 ## 🏆 KẾT QUẢ MỞ THƯỞNG MỚI NHẤT
 
-### 1. Xổ Số Kiến Thiết Miền Bắc (2026-12-01)
+### 1. Xổ Số Kiến Thiết Miền Bắc (2026-12-02)
 
 | Xổ Số Kiến Thiết Miền Bắc | Thống Kê Đầu - Đuôi Lô Tô |
 | :--- | :--- |
-| <table><tr><td><strong>Ngày quay</strong></td><td><strong>2026-12-01</strong></td></tr><tr><td><strong>Giải Đặc Biệt</strong></td><td><strong style="color:#ef4444; font-size:1.2em;">35839</strong></td></tr><tr><td>Giải Nhất</td><td><strong>23761</strong></td></tr><tr><td>Giải Nhì</td><td>50776, 88791</td></tr><tr><td>Giải Ba</td><td>30240, 82665, 14782<br>80144, 45572, 81738</td></tr><tr><td>Giải Tư</td><td>0239, 7870, 8489, 6660</td></tr><tr><td>Giải Năm</td><td>1549, 1537, 5059<br>4237, 9620, 4952</td></tr><tr><td>Giải Sáu</td><td>412, 804, 085</td></tr><tr><td>Giải Bảy</td><td>95, 46, 59, 71</td></tr></table> | <table><tr><th>Đầu</th><th>Đuôi Lô Tô</th></tr><tr><td><strong>0</strong></td><td>4</td></tr><tr><td><strong>1</strong></td><td>2</td></tr><tr><td><strong>2</strong></td><td>0</td></tr><tr><td><strong>3</strong></td><td>7, 7, 8, 9, 9</td></tr><tr><td><strong>4</strong></td><td>0, 4, 6, 9</td></tr><tr><td><strong>5</strong></td><td>2, 9, 9</td></tr><tr><td><strong>6</strong></td><td>0, 1, 5</td></tr><tr><td><strong>7</strong></td><td>0, 1, 2, 6</td></tr><tr><td><strong>8</strong></td><td>2, 5, 9</td></tr><tr><td><strong>9</strong></td><td>1, 5</td></tr></table> |
+| <table><tr><td><strong>Ngày quay</strong></td><td><strong>2026-12-02</strong></td></tr><tr><td><strong>Giải Đặc Biệt</strong></td><td><strong style="color:#ef4444; font-size:1.2em;">87304</strong></td></tr><tr><td>Giải Nhất</td><td><strong>24329</strong></td></tr><tr><td>Giải Nhì</td><td>64570, 43007</td></tr><tr><td>Giải Ba</td><td>44068, 82657, 31355<br>98301, 03759, 42514</td></tr><tr><td>Giải Tư</td><td>6806, 5261, 1541, 7240</td></tr><tr><td>Giải Năm</td><td>5642, 6763, 2332<br>2358, 1160, 4930</td></tr><tr><td>Giải Sáu</td><td>374, 019, 388</td></tr><tr><td>Giải Bảy</td><td>93, 77, 38, 57</td></tr></table> | <table><tr><th>Đầu</th><th>Đuôi Lô Tô</th></tr><tr><td><strong>0</strong></td><td>1, 4, 6, 7</td></tr><tr><td><strong>1</strong></td><td>4, 9</td></tr><tr><td><strong>2</strong></td><td>9</td></tr><tr><td><strong>3</strong></td><td>0, 2, 8</td></tr><tr><td><strong>4</strong></td><td>0, 1, 2</td></tr><tr><td><strong>5</strong></td><td>5, 7, 7, 8, 9</td></tr><tr><td><strong>6</strong></td><td>0, 1, 3, 8</td></tr><tr><td><strong>7</strong></td><td>0, 4, 7</td></tr><tr><td><strong>8</strong></td><td>8</td></tr><tr><td><strong>9</strong></td><td>3</td></tr></table> |
 
 ---
 
