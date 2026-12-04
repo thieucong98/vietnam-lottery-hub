@@ -327,79 +327,79 @@
     }
   ],
   "vietlott_655_latest": {
-    "date": "2026-12-01",
-    "id": "01431",
+    "date": "2026-12-03",
+    "id": "01432",
     "result": [
-      13,
-      16,
-      38,
-      40,
-      49,
-      52,
-      30
+      2,
+      8,
+      9,
+      11,
+      28,
+      37,
+      19
     ],
-    "process_time": "2026-12-01T12:00:06Z"
+    "process_time": "2026-12-04T00:00:04Z"
   },
   "vietlott_655_top_gan": [
     {
-      "number": "08",
-      "days_since": 36,
-      "last_date": "2026-09-08",
-      "max_gap": 38
-    },
-    {
-      "number": "09",
-      "days_since": 14,
-      "last_date": "2026-10-29",
-      "max_gap": 28
-    },
-    {
-      "number": "11",
-      "days_since": 13,
-      "last_date": "2026-10-31",
-      "max_gap": 46
-    },
-    {
       "number": "10",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-11-03",
       "max_gap": 37
     },
     {
       "number": "22",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-11-03",
       "max_gap": 39
     },
     {
       "number": "31",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-11-03",
       "max_gap": 37
     },
     {
-      "number": "19",
-      "days_since": 10,
-      "last_date": "2026-11-07",
-      "max_gap": 45
-    },
-    {
       "number": "26",
-      "days_since": 10,
+      "days_since": 11,
       "last_date": "2026-11-07",
       "max_gap": 45
     },
     {
       "number": "53",
-      "days_since": 10,
+      "days_since": 11,
       "last_date": "2026-11-07",
       "max_gap": 34
     },
     {
       "number": "01",
-      "days_since": 9,
+      "days_since": 10,
       "last_date": "2026-11-10",
       "max_gap": 46
+    },
+    {
+      "number": "12",
+      "days_since": 10,
+      "last_date": "2026-11-10",
+      "max_gap": 32
+    },
+    {
+      "number": "17",
+      "days_since": 9,
+      "last_date": "2026-11-12",
+      "max_gap": 42
+    },
+    {
+      "number": "25",
+      "days_since": 9,
+      "last_date": "2026-11-12",
+      "max_gap": 41
+    },
+    {
+      "number": "33",
+      "days_since": 9,
+      "last_date": "2026-11-12",
+      "max_gap": 36
     }
   ],
   "vietlott_645_latest": {
@@ -477,7 +477,7 @@
       "max_gap": 51
     }
   ],
-  "generated_at": "2026-12-03T13:27:32.010113",
+  "generated_at": "2026-12-04T05:25:29.715754",
   "vietlott_3d_latest": {
     "date": "2026-12-02",
     "id": "01166",
@@ -513,66 +513,66 @@
     }
   },
   "vietlott_3d_pro_latest": {
-    "date": "2026-12-01",
-    "id": "00812",
+    "date": "2026-12-03",
+    "id": "00813",
     "result": {
       "Giải Nhì": [
-        "187",
-        "032",
-        "088",
-        "091",
-        "524",
-        "104"
+        "939",
+        "995",
+        "673",
+        "639",
+        "893",
+        "791"
       ],
       "Giải Nhất": [
-        "822",
-        "468",
-        "308",
-        "920"
+        "886",
+        "155",
+        "766",
+        "146"
       ],
       "Giải ba": [
-        "570",
-        "630",
-        "712",
-        "444",
-        "619",
-        "172",
-        "970",
-        "405"
+        "458",
+        "517",
+        "338",
+        "611",
+        "468",
+        "184",
+        "453",
+        "318"
       ],
       "Giải Đặc biệt": [
-        "136",
-        "419"
+        "505",
+        "379"
       ]
     }
   },
   "vietlott_keno_latest": {
-    "date": "2026-12-03",
-    "id": "0305144",
+    "date": "2026-12-04",
+    "id": "0305263",
     "result": [
-      1,
-      5,
-      10,
-      11,
+      6,
+      7,
+      9,
+      15,
       16,
-      18,
-      25,
-      27,
+      17,
+      20,
+      32,
       35,
-      38,
+      40,
+      41,
+      44,
       45,
-      50,
-      53,
-      54,
-      59,
-      61,
+      51,
+      52,
+      55,
+      58,
       64,
-      68,
-      71,
-      80
+      72,
+      75
     ],
-    "big_small": "Lẻ (11)",
+    "big_small": "Hòa",
     "odd_even": "Hòa",
-    "process_time": "2026-12-03T04:04:31.059641"
+    "process_time": "2026-12-04T05:25:09.917907"
   }
 }

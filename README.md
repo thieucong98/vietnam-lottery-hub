@@ -9,7 +9,7 @@
 [![Legal Compliance](https://img.shields.io/badge/Compliance-Legal%20Disclaimer%20%26%2018%2B-emerald.svg)](LEGAL_DISCLAIMER.md)
 
 > 🌐 **Live Web App:** [https://thieucong98.github.io/vietnam-lottery-hub/](https://thieucong98.github.io/vietnam-lottery-hub/)  
-> 🔄 **Cập nhật dữ liệu tự động lần cuối:** 03/12/2026 13:27:41 (Giờ Việt Nam)  
+> 🔄 **Cập nhật dữ liệu tự động lần cuối:** 04/12/2026 05:25:36 (Giờ Việt Nam)  
 > 📊 **Nguồn dữ liệu:** Cào tự động và lưu trữ lịch sử hơn 20 năm (2005 - nay) từ Hội đồng Xổ số Kiến thiết & Vietlott.
 
 ---
@@ -90,8 +90,8 @@ Giám sát 20 bóng số Keno mỗi kỳ, Bàn cờ nhiệt phân tích vùng n�
 
 ### 2. Vietlott Power 6/55 & Mega 6/45
 
-* **Vietlott Power 6/55 (Kỳ #01431 - Ngày 2026-12-01):**  
-  `[13]` `[16]` `[38]` `[40]` `[49]` `[52]` | `★ [30]` (Số Đặc Biệt)
+* **Vietlott Power 6/55 (Kỳ #01432 - Ngày 2026-12-03):**  
+  `[02]` `[08]` `[09]` `[11]` `[28]` `[37]` | `★ [19]` (Số Đặc Biệt)
 
 * **Vietlott Mega 6/45 (Kỳ #01596 - Ngày 2026-12-02):**  
   `[04]` `[15]` `[29]` `[36]` `[39]` `[40]`
