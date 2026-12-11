@@ -9,7 +9,7 @@
 [![Legal Compliance](https://img.shields.io/badge/Compliance-Legal%20Disclaimer%20%26%2018%2B-emerald.svg)](LEGAL_DISCLAIMER.md)
 
 > 🌐 **Live Web App:** [https://thieucong98.github.io/vietnam-lottery-hub/](https://thieucong98.github.io/vietnam-lottery-hub/)  
-> 🔄 **Cập nhật dữ liệu tự động lần cuối:** 11/12/2026 04:24:54 (Giờ Việt Nam)  
+> 🔄 **Cập nhật dữ liệu tự động lần cuối:** 11/12/2026 21:09:07 (Giờ Việt Nam)  
 > 📊 **Nguồn dữ liệu:** Cào tự động và lưu trữ lịch sử hơn 20 năm (2005 - nay) từ Hội đồng Xổ số Kiến thiết & Vietlott.
 
 ---
@@ -80,11 +80,11 @@ Giám sát 20 bóng số Keno mỗi kỳ, Bàn cờ nhiệt phân tích vùng n�
 
 ## 🏆 KẾT QUẢ MỞ THƯỞNG MỚI NHẤT
 
-### 1. Xổ Số Kiến Thiết Miền Bắc (2026-12-10)
+### 1. Xổ Số Kiến Thiết Miền Bắc (2026-12-11)
 
 | Xổ Số Kiến Thiết Miền Bắc | Thống Kê Đầu - Đuôi Lô Tô |
 | :--- | :--- |
-| <table><tr><td><strong>Ngày quay</strong></td><td><strong>2026-12-10</strong></td></tr><tr><td><strong>Giải Đặc Biệt</strong></td><td><strong style="color:#ef4444; font-size:1.2em;">79951</strong></td></tr><tr><td>Giải Nhất</td><td><strong>47105</strong></td></tr><tr><td>Giải Nhì</td><td>67342, 02504</td></tr><tr><td>Giải Ba</td><td>10418, 72338, 69055<br>83861, 00663, 11600</td></tr><tr><td>Giải Tư</td><td>1152, 2481, 6830, 0170</td></tr><tr><td>Giải Năm</td><td>8421, 1571, 0433<br>4055, 2680, 4916</td></tr><tr><td>Giải Sáu</td><td>856, 232, 124</td></tr><tr><td>Giải Bảy</td><td>78, 58, 24, 75</td></tr></table> | <table><tr><th>Đầu</th><th>Đuôi Lô Tô</th></tr><tr><td><strong>0</strong></td><td>0, 4, 5</td></tr><tr><td><strong>1</strong></td><td>6, 8</td></tr><tr><td><strong>2</strong></td><td>1, 4, 4</td></tr><tr><td><strong>3</strong></td><td>0, 2, 3, 8</td></tr><tr><td><strong>4</strong></td><td>2</td></tr><tr><td><strong>5</strong></td><td>1, 2, 5, 5, 6, 8</td></tr><tr><td><strong>6</strong></td><td>1, 3</td></tr><tr><td><strong>7</strong></td><td>0, 1, 5, 8</td></tr><tr><td><strong>8</strong></td><td>0, 1</td></tr><tr><td><strong>9</strong></td><td>—</td></tr></table> |
+| <table><tr><td><strong>Ngày quay</strong></td><td><strong>2026-12-11</strong></td></tr><tr><td><strong>Giải Đặc Biệt</strong></td><td><strong style="color:#ef4444; font-size:1.2em;">15871</strong></td></tr><tr><td>Giải Nhất</td><td><strong>12368</strong></td></tr><tr><td>Giải Nhì</td><td>97693, 99221</td></tr><tr><td>Giải Ba</td><td>33529, 52333, 27753<br>79248, 29965, 89129</td></tr><tr><td>Giải Tư</td><td>0262, 2313, 8757, 3221</td></tr><tr><td>Giải Năm</td><td>3261, 9378, 3385<br>7035, 7442, 6678</td></tr><tr><td>Giải Sáu</td><td>665, 908, 319</td></tr><tr><td>Giải Bảy</td><td>10, 49, 45, 11</td></tr></table> | <table><tr><th>Đầu</th><th>Đuôi Lô Tô</th></tr><tr><td><strong>0</strong></td><td>8</td></tr><tr><td><strong>1</strong></td><td>0, 1, 3, 9</td></tr><tr><td><strong>2</strong></td><td>1, 1, 9, 9</td></tr><tr><td><strong>3</strong></td><td>3, 5</td></tr><tr><td><strong>4</strong></td><td>2, 5, 8, 9</td></tr><tr><td><strong>5</strong></td><td>3, 7</td></tr><tr><td><strong>6</strong></td><td>1, 2, 5, 5, 8</td></tr><tr><td><strong>7</strong></td><td>1, 8, 8</td></tr><tr><td><strong>8</strong></td><td>5</td></tr><tr><td><strong>9</strong></td><td>3</td></tr></table> |
 
 ---
 
@@ -93,8 +93,8 @@ Giám sát 20 bóng số Keno mỗi kỳ, Bàn cờ nhiệt phân tích vùng n�
 * **Vietlott Power 6/55 (Kỳ #01435 - Ngày 2026-12-10):**  
   `[03]` `[16]` `[37]` `[41]` `[43]` `[54]` | `★ [09]` (Số Đặc Biệt)
 
-* **Vietlott Mega 6/45 (Kỳ #01599 - Ngày 2026-12-09):**  
-  `[20]` `[22]` `[30]` `[33]` `[34]` `[44]`
+* **Vietlott Mega 6/45 (Kỳ #01600 - Ngày 2026-12-11):**  
+  `[03]` `[08]` `[09]` `[13]` `[15]` `[38]`
 
 ---
 
