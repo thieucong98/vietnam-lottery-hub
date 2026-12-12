@@ -1,67 +1,68 @@
 {
   "xsmb_latest": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "raw_prizes": {
-      "date": "2026-12-11",
-      "special": 15871,
-      "prize1": 12368,
-      "prize2_1": 97693,
-      "prize2_2": 99221,
-      "prize3_1": 33529,
-      "prize3_2": 52333,
-      "prize3_3": 27753,
-      "prize3_4": 79248,
-      "prize3_5": 29965,
-      "prize3_6": 89129,
-      "prize4_1": 262,
-      "prize4_2": 2313,
-      "prize4_3": 8757,
-      "prize4_4": 3221,
-      "prize5_1": 3261,
-      "prize5_2": 9378,
-      "prize5_3": 3385,
-      "prize5_4": 7035,
-      "prize5_5": 7442,
-      "prize5_6": 6678,
-      "prize6_1": 665,
-      "prize6_2": 908,
-      "prize6_3": 319,
-      "prize7_1": 10,
-      "prize7_2": 49,
-      "prize7_3": 45,
-      "prize7_4": 11
+      "date": "2026-12-12",
+      "special": 86211,
+      "prize1": 93395,
+      "prize2_1": 96708,
+      "prize2_2": 16513,
+      "prize3_1": 24924,
+      "prize3_2": 10237,
+      "prize3_3": 2182,
+      "prize3_4": 99749,
+      "prize3_5": 63428,
+      "prize3_6": 41930,
+      "prize4_1": 2547,
+      "prize4_2": 6010,
+      "prize4_3": 3788,
+      "prize4_4": 992,
+      "prize5_1": 6179,
+      "prize5_2": 3326,
+      "prize5_3": 1389,
+      "prize5_4": 5394,
+      "prize5_5": 5138,
+      "prize5_6": 8596,
+      "prize6_1": 93,
+      "prize6_2": 119,
+      "prize6_3": 81,
+      "prize7_1": 2,
+      "prize7_2": 66,
+      "prize7_3": 76,
+      "prize7_4": 31
     },
     "loto_numbers": [
+      "02",
       "08",
       "10",
       "11",
       "13",
       "19",
-      "21",
-      "21",
-      "29",
-      "29",
-      "33",
-      "35",
-      "42",
-      "45",
-      "48",
+      "24",
+      "26",
+      "28",
+      "30",
+      "31",
+      "37",
+      "38",
+      "47",
       "49",
-      "53",
-      "57",
-      "61",
-      "62",
-      "65",
-      "65",
-      "68",
-      "71",
-      "78",
-      "78",
-      "85",
-      "93"
+      "66",
+      "76",
+      "79",
+      "81",
+      "82",
+      "88",
+      "89",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96"
     ],
     "heads": {
       "0": [
+        2,
         8
       ],
       "1": [
@@ -71,182 +72,182 @@
         9
       ],
       "2": [
-        1,
-        1,
-        9,
-        9
+        4,
+        6,
+        8
       ],
       "3": [
-        3,
-        5
+        0,
+        1,
+        7,
+        8
       ],
       "4": [
+        7,
+        9
+      ],
+      "5": [],
+      "6": [
+        6
+      ],
+      "7": [
+        6,
+        9
+      ],
+      "8": [
+        1,
         2,
-        5,
         8,
         9
       ],
-      "5": [
-        3,
-        7
-      ],
-      "6": [
-        1,
-        2,
-        5,
-        5,
-        8
-      ],
-      "7": [
-        1,
-        8,
-        8
-      ],
-      "8": [
-        5
-      ],
       "9": [
-        3
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     "tails": {
       "0": [
-        1
+        1,
+        3
       ],
       "1": [
         1,
-        2,
-        2,
-        6,
-        7
+        3,
+        8
       ],
       "2": [
-        4,
-        6
+        0,
+        8,
+        9
       ],
       "3": [
         1,
-        3,
-        5,
         9
       ],
-      "4": [],
-      "5": [
-        3,
-        4,
-        6,
-        6,
-        8
+      "4": [
+        2,
+        9
       ],
-      "6": [],
+      "5": [
+        9
+      ],
+      "6": [
+        2,
+        6,
+        7,
+        9
+      ],
       "7": [
-        5
+        3,
+        4
       ],
       "8": [
         0,
-        4,
-        6,
-        7,
-        7
+        2,
+        3,
+        8
       ],
       "9": [
         1,
-        2,
-        2,
-        4
+        4,
+        7,
+        8
       ]
     }
   },
   "xsmb_top_gan": [
     {
       "number": "25",
-      "days_since": 16,
+      "days_since": 17,
       "last_date": "2026-11-25",
       "max_gap": 24
     },
     {
-      "number": "28",
-      "days_since": 15,
-      "last_date": "2026-11-26",
-      "max_gap": 30
-    },
-    {
-      "number": "02",
-      "days_since": 14,
-      "last_date": "2026-11-27",
-      "max_gap": 22
-    },
-    {
-      "number": "47",
-      "days_since": 11,
-      "last_date": "2026-11-30",
-      "max_gap": 29
-    },
-    {
-      "number": "37",
-      "days_since": 10,
-      "last_date": "2026-12-01",
-      "max_gap": 25
-    },
-    {
       "number": "91",
-      "days_since": 10,
+      "days_since": 11,
       "last_date": "2026-12-01",
       "max_gap": 31
     },
     {
       "number": "14",
-      "days_since": 9,
+      "days_since": 10,
       "last_date": "2026-12-02",
       "max_gap": 33
     },
     {
       "number": "60",
-      "days_since": 9,
+      "days_since": 10,
       "last_date": "2026-12-02",
       "max_gap": 26
     },
     {
       "number": "06",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-03",
       "max_gap": 27
     },
     {
       "number": "15",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-03",
       "max_gap": 27
     },
     {
       "number": "17",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-03",
       "max_gap": 29
     },
     {
       "number": "50",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-03",
       "max_gap": 26
     },
     {
       "number": "83",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-03",
       "max_gap": 27
     },
     {
       "number": "20",
-      "days_since": 7,
+      "days_since": 8,
       "last_date": "2026-12-04",
       "max_gap": 25
     },
     {
       "number": "34",
-      "days_since": 7,
+      "days_since": 8,
       "last_date": "2026-12-04",
       "max_gap": 34
+    },
+    {
+      "number": "64",
+      "days_since": 8,
+      "last_date": "2026-12-04",
+      "max_gap": 25
+    },
+    {
+      "number": "86",
+      "days_since": 8,
+      "last_date": "2026-12-04",
+      "max_gap": 28
+    },
+    {
+      "number": "03",
+      "days_since": 7,
+      "last_date": "2026-12-05",
+      "max_gap": 31
+    },
+    {
+      "number": "12",
+      "days_since": 7,
+      "last_date": "2026-12-05",
+      "max_gap": 25
     }
   ],
   "xsmb_top_frequent": [
@@ -256,19 +257,14 @@
       "total_hits": 2066
     },
     {
-      "number": "34",
-      "freq_100d": 39,
-      "total_hits": 1999
-    },
-    {
-      "number": "75",
-      "freq_100d": 39,
-      "total_hits": 2095
-    },
-    {
       "number": "14",
       "freq_100d": 38,
       "total_hits": 2094
+    },
+    {
+      "number": "24",
+      "freq_100d": 38,
+      "total_hits": 2129
     },
     {
       "number": "53",
@@ -276,14 +272,24 @@
       "total_hits": 2055
     },
     {
-      "number": "24",
+      "number": "75",
+      "freq_100d": 38,
+      "total_hits": 2095
+    },
+    {
+      "number": "34",
       "freq_100d": 37,
-      "total_hits": 2128
+      "total_hits": 1999
     },
     {
       "number": "48",
       "freq_100d": 37,
       "total_hits": 2060
+    },
+    {
+      "number": "92",
+      "freq_100d": 36,
+      "total_hits": 2136
     },
     {
       "number": "06",
@@ -296,24 +302,14 @@
       "total_hits": 2011
     },
     {
-      "number": "92",
-      "freq_100d": 35,
-      "total_hits": 2135
-    },
-    {
       "number": "19",
-      "freq_100d": 33,
-      "total_hits": 2110
+      "freq_100d": 34,
+      "total_hits": 2111
     },
     {
       "number": "32",
       "freq_100d": 33,
       "total_hits": 2121
-    },
-    {
-      "number": "33",
-      "freq_100d": 33,
-      "total_hits": 2049
     },
     {
       "number": "52",
@@ -324,80 +320,85 @@
       "number": "63",
       "freq_100d": 33,
       "total_hits": 2067
+    },
+    {
+      "number": "33",
+      "freq_100d": 32,
+      "total_hits": 2049
     }
   ],
   "vietlott_655_latest": {
-    "date": "2026-12-10",
-    "id": "01435",
+    "date": "2026-12-12",
+    "id": "01436",
     "result": [
       3,
-      16,
-      37,
+      17,
+      39,
       41,
+      42,
       43,
-      54,
-      9
+      49
     ],
-    "process_time": "2026-12-10T12:00:05Z"
+    "process_time": "2026-12-12T12:00:05Z"
   },
   "vietlott_655_top_gan": [
     {
       "number": "10",
-      "days_since": 16,
+      "days_since": 17,
       "last_date": "2026-11-03",
       "max_gap": 37
     },
     {
       "number": "22",
-      "days_since": 16,
+      "days_since": 17,
       "last_date": "2026-11-03",
       "max_gap": 39
     },
     {
       "number": "31",
-      "days_since": 16,
+      "days_since": 17,
       "last_date": "2026-11-03",
       "max_gap": 37
     },
     {
       "number": "26",
-      "days_since": 14,
+      "days_since": 15,
       "last_date": "2026-11-07",
       "max_gap": 45
     },
     {
       "number": "53",
-      "days_since": 14,
+      "days_since": 15,
       "last_date": "2026-11-07",
       "max_gap": 34
     },
     {
       "number": "01",
-      "days_since": 13,
+      "days_since": 14,
       "last_date": "2026-11-10",
       "max_gap": 46
     },
     {
       "number": "12",
-      "days_since": 13,
+      "days_since": 14,
       "last_date": "2026-11-10",
       "max_gap": 32
     },
     {
       "number": "33",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-11-12",
       "max_gap": 36
     },
     {
       "number": "35",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-11-12",
       "max_gap": 55
     },
     {
       "number": "48",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-11-12",
       "max_gap": 33
     }
@@ -477,7 +478,7 @@
       "max_gap": 36
     }
   ],
-  "generated_at": "2026-12-12T04:12:55.431759",
+  "generated_at": "2026-12-12T19:55:23.801413",
   "vietlott_3d_latest": {
     "date": "2026-12-11",
     "id": "01170",
@@ -513,66 +514,66 @@
     }
   },
   "vietlott_3d_pro_latest": {
-    "date": "2026-12-10",
-    "id": "00816",
+    "date": "2026-12-12",
+    "id": "00817",
     "result": {
       "Giải Nhì": [
-        "740",
-        "777",
-        "910",
-        "620",
-        "978",
-        "291"
+        "891",
+        "327",
+        "351",
+        "032",
+        "106",
+        "658"
       ],
       "Giải Nhất": [
-        "497",
-        "391",
-        "438",
-        "779"
+        "025",
+        "130",
+        "085",
+        "224"
       ],
       "Giải ba": [
-        "851",
-        "119",
-        "918",
-        "060",
-        "766",
-        "716",
-        "810",
-        "489"
+        "285",
+        "821",
+        "311",
+        "136",
+        "728",
+        "162",
+        "032",
+        "607"
       ],
       "Giải Đặc biệt": [
-        "378",
-        "287"
+        "599",
+        "397"
       ]
     }
   },
   "vietlott_keno_latest": {
     "date": "2026-12-12",
-    "id": "0306215",
+    "id": "0306305",
     "result": [
-      3,
-      8,
-      12,
+      11,
       13,
-      20,
-      31,
-      47,
-      49,
-      50,
-      53,
+      23,
+      25,
+      33,
+      34,
+      38,
+      39,
       54,
-      59,
+      55,
+      56,
+      58,
+      60,
       61,
-      66,
+      63,
       67,
-      70,
+      68,
       71,
-      73,
-      75,
-      78
+      78,
+      80
     ],
-    "big_small": "Lẻ (12)",
-    "odd_even": "Lớn (14)",
-    "process_time": "2026-12-12T04:12:34.518864"
+    "big_small": "Lẻ (11)",
+    "odd_even": "Lớn (12)",
+    "process_time": "2026-12-12T19:55:02.786671"
   }
 }
