@@ -1,258 +1,259 @@
 {
   "metadata": {
-    "latest_date": "2026-12-26",
-    "total_draws": 7656,
-    "generated_at": "2026-12-27T11:19:56.821316"
+    "latest_date": "2026-12-27",
+    "total_draws": 7657,
+    "generated_at": "2026-12-27T17:23:53.386446"
   },
   "latest_draw": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "raw_prizes": {
-      "date": "2026-12-26",
-      "special": 89936,
-      "prize1": 48963,
-      "prize2_1": 39170,
-      "prize2_2": 13702,
-      "prize3_1": 62363,
-      "prize3_2": 96886,
-      "prize3_3": 26756,
-      "prize3_4": 5566,
-      "prize3_5": 42899,
-      "prize3_6": 77576,
-      "prize4_1": 8014,
-      "prize4_2": 4060,
-      "prize4_3": 2735,
-      "prize4_4": 1451,
-      "prize5_1": 4553,
-      "prize5_2": 6276,
-      "prize5_3": 4978,
-      "prize5_4": 2280,
-      "prize5_5": 3150,
-      "prize5_6": 3816,
-      "prize6_1": 983,
-      "prize6_2": 781,
-      "prize6_3": 393,
-      "prize7_1": 23,
-      "prize7_2": 6,
-      "prize7_3": 49,
-      "prize7_4": 69
+      "date": "2026-12-27",
+      "special": 91568,
+      "prize1": 24081,
+      "prize2_1": 34274,
+      "prize2_2": 77041,
+      "prize3_1": 18696,
+      "prize3_2": 76590,
+      "prize3_3": 51620,
+      "prize3_4": 54407,
+      "prize3_5": 29582,
+      "prize3_6": 73416,
+      "prize4_1": 6034,
+      "prize4_2": 3027,
+      "prize4_3": 2682,
+      "prize4_4": 2788,
+      "prize5_1": 7262,
+      "prize5_2": 3025,
+      "prize5_3": 4215,
+      "prize5_4": 331,
+      "prize5_5": 2308,
+      "prize5_6": 3957,
+      "prize6_1": 629,
+      "prize6_2": 753,
+      "prize6_3": 998,
+      "prize7_1": 7,
+      "prize7_2": 39,
+      "prize7_3": 59,
+      "prize7_4": 65
     },
     "loto_numbers": [
-      "02",
-      "06",
-      "14",
+      "07",
+      "07",
+      "08",
+      "15",
       "16",
-      "23",
-      "35",
-      "36",
-      "49",
-      "50",
-      "51",
+      "20",
+      "25",
+      "27",
+      "29",
+      "31",
+      "34",
+      "39",
+      "41",
       "53",
-      "56",
-      "60",
-      "63",
-      "63",
-      "66",
-      "69",
-      "70",
-      "76",
-      "76",
-      "78",
-      "80",
+      "57",
+      "59",
+      "62",
+      "65",
+      "68",
+      "74",
       "81",
-      "83",
-      "86",
-      "93",
-      "99"
+      "82",
+      "82",
+      "88",
+      "90",
+      "96",
+      "98"
     ],
     "heads": {
       "0": [
-        2,
-        6
-      ],
-      "1": [
-        4,
-        6
-      ],
-      "2": [
-        3
-      ],
-      "3": [
-        5,
-        6
-      ],
-      "4": [
-        9
-      ],
-      "5": [
-        0,
-        1,
-        3,
-        6
-      ],
-      "6": [
-        0,
-        3,
-        3,
-        6,
-        9
-      ],
-      "7": [
-        0,
-        6,
-        6,
-        8
-      ],
-      "8": [
-        0,
-        1,
-        3,
-        6
-      ],
-      "9": [
-        3,
-        9
-      ]
-    },
-    "tails": {
-      "0": [
-        5,
-        6,
+        7,
         7,
         8
       ],
       "1": [
         5,
-        8
+        6
       ],
       "2": [
-        0
+        0,
+        5,
+        7,
+        9
       ],
       "3": [
-        2,
-        5,
-        6,
-        6,
-        8,
+        1,
+        4,
         9
       ],
       "4": [
         1
       ],
       "5": [
-        3
+        3,
+        7,
+        9
       ],
       "6": [
-        0,
-        1,
-        3,
+        2,
         5,
-        6,
-        7,
-        7,
         8
       ],
-      "7": [],
+      "7": [
+        4
+      ],
       "8": [
-        7
+        1,
+        2,
+        2,
+        8
       ],
       "9": [
-        4,
+        0,
         6,
+        8
+      ]
+    },
+    "tails": {
+      "0": [
+        2,
         9
+      ],
+      "1": [
+        3,
+        4,
+        8
+      ],
+      "2": [
+        6,
+        8,
+        8
+      ],
+      "3": [
+        5
+      ],
+      "4": [
+        3,
+        7
+      ],
+      "5": [
+        1,
+        2,
+        6
+      ],
+      "6": [
+        1,
+        9
+      ],
+      "7": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "8": [
+        0,
+        6,
+        8,
+        9
+      ],
+      "9": [
+        2,
+        3,
+        5
       ]
     }
   },
   "top_gan": [
     {
       "number": "12",
-      "days_since": 21,
+      "days_since": 22,
       "last_date": "2026-12-05",
       "max_gap": 25
     },
     {
-      "number": "68",
-      "days_since": 15,
-      "last_date": "2026-12-11",
-      "max_gap": 27
-    },
-    {
       "number": "30",
-      "days_since": 14,
+      "days_since": 15,
       "last_date": "2026-12-12",
       "max_gap": 29
     },
     {
       "number": "28",
-      "days_since": 13,
+      "days_since": 14,
       "last_date": "2026-12-13",
       "max_gap": 30
     },
     {
-      "number": "34",
-      "days_since": 12,
-      "last_date": "2026-12-14",
-      "max_gap": 34
-    },
-    {
-      "number": "31",
-      "days_since": 11,
-      "last_date": "2026-12-15",
-      "max_gap": 38
-    },
-    {
-      "number": "90",
-      "days_since": 11,
-      "last_date": "2026-12-15",
-      "max_gap": 24
-    },
-    {
       "number": "72",
-      "days_since": 9,
+      "days_since": 10,
       "last_date": "2026-12-17",
       "max_gap": 29
     },
     {
       "number": "89",
-      "days_since": 9,
+      "days_since": 10,
       "last_date": "2026-12-17",
       "max_gap": 31
     },
     {
       "number": "00",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-18",
       "max_gap": 28
     },
     {
       "number": "09",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-18",
       "max_gap": 26
     },
     {
       "number": "17",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-18",
       "max_gap": 29
     },
     {
       "number": "19",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-18",
       "max_gap": 26
     },
     {
       "number": "40",
-      "days_since": 8,
+      "days_since": 9,
       "last_date": "2026-12-18",
       "max_gap": 31
     },
     {
-      "number": "41",
+      "number": "64",
       "days_since": 8,
-      "last_date": "2026-12-18",
-      "max_gap": 32
+      "last_date": "2026-12-19",
+      "max_gap": 25
+    },
+    {
+      "number": "87",
+      "days_since": 8,
+      "last_date": "2026-12-19",
+      "max_gap": 23
+    },
+    {
+      "number": "92",
+      "days_since": 8,
+      "last_date": "2026-12-19",
+      "max_gap": 31
+    },
+    {
+      "number": "05",
+      "days_since": 7,
+      "last_date": "2026-12-20",
+      "max_gap": 26
+    },
+    {
+      "number": "43",
+      "days_since": 7,
+      "last_date": "2026-12-20",
+      "max_gap": 30
     }
   ],
   "top_frequent": [
@@ -272,11 +273,6 @@
       "total_hits": 2134
     },
     {
-      "number": "32",
-      "freq_100d": 38,
-      "total_hits": 2128
-    },
-    {
       "number": "75",
       "freq_100d": 38,
       "total_hits": 2099
@@ -294,12 +290,7 @@
     {
       "number": "53",
       "freq_100d": 36,
-      "total_hits": 2057
-    },
-    {
-      "number": "92",
-      "freq_100d": 36,
-      "total_hits": 2139
+      "total_hits": 2058
     },
     {
       "number": "97",
@@ -307,9 +298,19 @@
       "total_hits": 2086
     },
     {
-      "number": "45",
+      "number": "32",
       "freq_100d": 35,
-      "total_hits": 2021
+      "total_hits": 2128
+    },
+    {
+      "number": "92",
+      "freq_100d": 35,
+      "total_hits": 2139
+    },
+    {
+      "number": "34",
+      "freq_100d": 34,
+      "total_hits": 2001
     },
     {
       "number": "52",
@@ -317,19 +318,19 @@
       "total_hits": 2162
     },
     {
+      "number": "08",
+      "freq_100d": 33,
+      "total_hits": 2066
+    },
+    {
       "number": "19",
       "freq_100d": 33,
       "total_hits": 2114
     },
     {
-      "number": "33",
+      "number": "45",
       "freq_100d": 33,
-      "total_hits": 2053
-    },
-    {
-      "number": "34",
-      "freq_100d": 33,
-      "total_hits": 2000
+      "total_hits": 2021
     }
   ],
   "numbers": {
@@ -339,7 +340,7 @@
       "special_hits": 82,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-18",
-      "days_since_last": 8,
+      "days_since_last": 9,
       "max_gap_historical": 28,
       "average_gap": 3.2,
       "freq_30d": 5,
@@ -347,7 +348,7 @@
       "freq_100d": 24,
       "freq_365d": 89,
       "is_gan": false,
-      "gan_risk_gauge": 28.6,
+      "gan_risk_gauge": 32.1,
       "top_pairs": [
         {
           "number": "83",
@@ -648,15 +649,15 @@
       "special_hits": 87,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 24,
       "average_gap": 3.1,
-      "freq_30d": 11,
-      "freq_60d": 21,
+      "freq_30d": 9,
+      "freq_60d": 20,
       "freq_100d": 28,
       "freq_365d": 93,
       "is_gan": false,
-      "gan_risk_gauge": 8.3,
+      "gan_risk_gauge": 12.5,
       "top_pairs": [
         {
           "number": "52",
@@ -955,15 +956,15 @@
       "special_hits": 70,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 22,
       "average_gap": 3.2,
-      "freq_30d": 5,
+      "freq_30d": 4,
       "freq_60d": 11,
       "freq_100d": 22,
       "freq_365d": 86,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 4.5,
       "top_pairs": [
         {
           "number": "63",
@@ -1263,15 +1264,15 @@
       "special_hits": 79,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 31,
       "average_gap": 3.2,
       "freq_30d": 10,
       "freq_60d": 16,
       "freq_100d": 27,
-      "freq_365d": 92,
+      "freq_365d": 91,
       "is_gan": false,
-      "gan_risk_gauge": 3.2,
+      "gan_risk_gauge": 6.5,
       "top_pairs": [
         {
           "number": "04",
@@ -1279,7 +1280,7 @@
         },
         {
           "number": "69",
-          "co_count": 28
+          "co_count": 27
         },
         {
           "number": "91",
@@ -1290,8 +1291,8 @@
           "co_count": 26
         },
         {
-          "number": "48",
-          "co_count": 26
+          "number": "73",
+          "co_count": 25
         }
       ],
       "yearly_distribution": {
@@ -1568,7 +1569,7 @@
       "special_hits": 78,
       "first_seen_date": "2005-10-06",
       "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "days_since_last": 5,
       "max_gap_historical": 34,
       "average_gap": 3.1,
       "freq_30d": 18,
@@ -1576,7 +1577,7 @@
       "freq_100d": 45,
       "freq_365d": 108,
       "is_gan": false,
-      "gan_risk_gauge": 11.8,
+      "gan_risk_gauge": 14.7,
       "top_pairs": [
         {
           "number": "14",
@@ -1880,35 +1881,35 @@
       "special_hits": 83,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-20",
-      "days_since_last": 6,
+      "days_since_last": 7,
       "max_gap_historical": 26,
       "average_gap": 3.2,
-      "freq_30d": 6,
-      "freq_60d": 11,
+      "freq_30d": 5,
+      "freq_60d": 10,
       "freq_100d": 17,
-      "freq_365d": 85,
+      "freq_365d": 84,
       "is_gan": false,
-      "gan_risk_gauge": 23.1,
+      "gan_risk_gauge": 26.9,
       "top_pairs": [
         {
           "number": "69",
-          "co_count": 28
+          "co_count": 27
         },
         {
           "number": "91",
           "co_count": 27
         },
         {
-          "number": "17",
-          "co_count": 26
-        },
-        {
-          "number": "67",
-          "co_count": 25
-        },
-        {
           "number": "31",
           "co_count": 25
+        },
+        {
+          "number": "17",
+          "co_count": 25
+        },
+        {
+          "number": "68",
+          "co_count": 24
         }
       ],
       "yearly_distribution": {
@@ -2187,7 +2188,7 @@
       "special_hits": 78,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 27,
       "average_gap": 3.3,
       "freq_30d": 7,
@@ -2195,7 +2196,7 @@
       "freq_100d": 36,
       "freq_365d": 98,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.7,
       "top_pairs": [
         {
           "number": "54",
@@ -2492,19 +2493,19 @@
     },
     "07": {
       "number": "07",
-      "total_hits": 2036,
+      "total_hits": 2038,
       "special_hits": 63,
       "first_seen_date": "2005-10-03",
-      "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 28,
       "average_gap": 3.3,
-      "freq_30d": 8,
-      "freq_60d": 15,
-      "freq_100d": 21,
-      "freq_365d": 89,
+      "freq_30d": 10,
+      "freq_60d": 17,
+      "freq_100d": 23,
+      "freq_365d": 91,
       "is_gan": false,
-      "gan_risk_gauge": 3.6,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "91",
@@ -2523,7 +2524,7 @@
           "co_count": 25
         },
         {
-          "number": "06",
+          "number": "20",
           "co_count": 25
         }
       ],
@@ -2549,9 +2550,18 @@
         "2023": 83,
         "2024": 83,
         "2025": 76,
-        "2026": 80
+        "2026": 81
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize3_4",
+            "prize7_1"
+          ],
+          "hits": 2,
+          "is_special": false
+        },
         {
           "date": "2026-12-25",
           "prizes": [
@@ -2785,39 +2795,31 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-19",
-          "prizes": [
-            "prize3_4"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
     "08": {
       "number": "08",
-      "total_hits": 2065,
+      "total_hits": 2066,
       "special_hits": 86,
       "first_seen_date": "2005-10-17",
-      "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 27,
       "average_gap": 3.2,
-      "freq_30d": 13,
+      "freq_30d": 14,
       "freq_60d": 23,
-      "freq_100d": 32,
-      "freq_365d": 102,
+      "freq_100d": 33,
+      "freq_365d": 103,
       "is_gan": false,
-      "gan_risk_gauge": 3.7,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
-          "number": "73",
+          "number": "96",
           "co_count": 28
         },
         {
-          "number": "56",
+          "number": "73",
           "co_count": 28
         },
         {
@@ -2825,11 +2827,11 @@
           "co_count": 28
         },
         {
-          "number": "96",
-          "co_count": 27
+          "number": "56",
+          "co_count": 28
         },
         {
-          "number": "52",
+          "number": "31",
           "co_count": 27
         }
       ],
@@ -2855,9 +2857,17 @@
         "2023": 92,
         "2024": 69,
         "2025": 94,
-        "2026": 83
+        "2026": 84
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize5_5"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-25",
           "prizes": [
@@ -3095,14 +3105,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-07",
-          "prizes": [
-            "prize4_3"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -3112,7 +3114,7 @@
       "special_hits": 91,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-18",
-      "days_since_last": 8,
+      "days_since_last": 9,
       "max_gap_historical": 26,
       "average_gap": 3.2,
       "freq_30d": 5,
@@ -3120,7 +3122,7 @@
       "freq_100d": 23,
       "freq_365d": 108,
       "is_gan": false,
-      "gan_risk_gauge": 30.8,
+      "gan_risk_gauge": 34.6,
       "top_pairs": [
         {
           "number": "64",
@@ -3419,7 +3421,7 @@
       "special_hits": 81,
       "first_seen_date": "2005-10-07",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 35,
       "average_gap": 3.1,
       "freq_30d": 5,
@@ -3427,7 +3429,7 @@
       "freq_100d": 17,
       "freq_365d": 93,
       "is_gan": false,
-      "gan_risk_gauge": 5.7,
+      "gan_risk_gauge": 8.6,
       "top_pairs": [
         {
           "number": "13",
@@ -3723,7 +3725,7 @@
       "special_hits": 75,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 27,
       "average_gap": 3.2,
       "freq_30d": 8,
@@ -3731,7 +3733,7 @@
       "freq_100d": 26,
       "freq_365d": 94,
       "is_gan": false,
-      "gan_risk_gauge": 3.7,
+      "gan_risk_gauge": 7.4,
       "top_pairs": [
         {
           "number": "06",
@@ -4029,26 +4031,26 @@
       "special_hits": 69,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-05",
-      "days_since_last": 21,
+      "days_since_last": 22,
       "max_gap_historical": 25,
       "average_gap": 3.1,
       "freq_30d": 5,
       "freq_60d": 16,
       "freq_100d": 23,
-      "freq_365d": 95,
+      "freq_365d": 94,
       "is_gan": true,
-      "gan_risk_gauge": 84.0,
+      "gan_risk_gauge": 88.0,
       "top_pairs": [
         {
           "number": "17",
-          "co_count": 29
-        },
-        {
-          "number": "60",
           "co_count": 28
         },
         {
           "number": "73",
+          "co_count": 27
+        },
+        {
+          "number": "60",
           "co_count": 27
         },
         {
@@ -4057,7 +4059,7 @@
         },
         {
           "number": "48",
-          "co_count": 27
+          "co_count": 26
         }
       ],
       "yearly_distribution": {
@@ -4335,23 +4337,23 @@
       "special_hits": 69,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 25,
       "average_gap": 3.2,
       "freq_30d": 5,
       "freq_60d": 11,
       "freq_100d": 18,
-      "freq_365d": 110,
+      "freq_365d": 109,
       "is_gan": false,
-      "gan_risk_gauge": 4.0,
+      "gan_risk_gauge": 8.0,
       "top_pairs": [
-        {
-          "number": "69",
-          "co_count": 33
-        },
         {
           "number": "31",
           "co_count": 33
+        },
+        {
+          "number": "69",
+          "co_count": 32
         },
         {
           "number": "54",
@@ -4640,7 +4642,7 @@
       "special_hits": 72,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 33,
       "average_gap": 3.2,
       "freq_30d": 10,
@@ -4648,7 +4650,7 @@
       "freq_100d": 41,
       "freq_365d": 124,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.0,
       "top_pairs": [
         {
           "number": "04",
@@ -4947,19 +4949,19 @@
     },
     "15": {
       "number": "15",
-      "total_hits": 2041,
+      "total_hits": 2042,
       "special_hits": 87,
       "first_seen_date": "2005-10-04",
-      "last_seen_date": "2026-12-20",
-      "days_since_last": 6,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 27,
       "average_gap": 3.3,
       "freq_30d": 6,
-      "freq_60d": 10,
-      "freq_100d": 18,
-      "freq_365d": 80,
+      "freq_60d": 11,
+      "freq_100d": 19,
+      "freq_365d": 81,
       "is_gan": false,
-      "gan_risk_gauge": 22.2,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "91",
@@ -5004,9 +5006,17 @@
         "2023": 80,
         "2024": 90,
         "2025": 78,
-        "2026": 68
+        "2026": 69
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize5_3"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-20",
           "prizes": [
@@ -5242,30 +5252,22 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-07-06",
-          "prizes": [
-            "prize5_6"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
     "16": {
       "number": "16",
-      "total_hits": 2089,
+      "total_hits": 2090,
       "special_hits": 78,
       "first_seen_date": "2005-10-05",
-      "last_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-27",
       "days_since_last": 0,
       "max_gap_historical": 43,
       "average_gap": 3.2,
       "freq_30d": 10,
-      "freq_60d": 15,
-      "freq_100d": 30,
-      "freq_365d": 94,
+      "freq_60d": 16,
+      "freq_100d": 31,
+      "freq_365d": 95,
       "is_gan": false,
       "gan_risk_gauge": 0.0,
       "top_pairs": [
@@ -5279,7 +5281,7 @@
         },
         {
           "number": "62",
-          "co_count": 27
+          "co_count": 28
         },
         {
           "number": "77",
@@ -5312,9 +5314,17 @@
         "2023": 97,
         "2024": 96,
         "2025": 90,
-        "2026": 81
+        "2026": 82
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize3_6"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-26",
           "prizes": [
@@ -5550,15 +5560,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-31",
-          "prizes": [
-            "prize5_1",
-            "prize5_5"
-          ],
-          "hits": 2,
-          "is_special": false
         }
       ]
     },
@@ -5568,15 +5569,15 @@
       "special_hits": 86,
       "first_seen_date": "2005-10-07",
       "last_seen_date": "2026-12-18",
-      "days_since_last": 8,
+      "days_since_last": 9,
       "max_gap_historical": 29,
       "average_gap": 3.3,
       "freq_30d": 6,
-      "freq_60d": 21,
+      "freq_60d": 20,
       "freq_100d": 29,
-      "freq_365d": 117,
+      "freq_365d": 116,
       "is_gan": false,
-      "gan_risk_gauge": 27.6,
+      "gan_risk_gauge": 31.0,
       "top_pairs": [
         {
           "number": "62",
@@ -5588,7 +5589,7 @@
         },
         {
           "number": "95",
-          "co_count": 31
+          "co_count": 30
         },
         {
           "number": "45",
@@ -5596,7 +5597,7 @@
         },
         {
           "number": "13",
-          "co_count": 30
+          "co_count": 29
         }
       ],
       "yearly_distribution": {
@@ -5878,15 +5879,15 @@
       "special_hits": 79,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 30,
       "average_gap": 3.2,
-      "freq_30d": 9,
+      "freq_30d": 8,
       "freq_60d": 11,
       "freq_100d": 18,
       "freq_365d": 80,
       "is_gan": false,
-      "gan_risk_gauge": 6.7,
+      "gan_risk_gauge": 10.0,
       "top_pairs": [
         {
           "number": "69",
@@ -6188,7 +6189,7 @@
       "special_hits": 76,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-18",
-      "days_since_last": 8,
+      "days_since_last": 9,
       "max_gap_historical": 26,
       "average_gap": 3.2,
       "freq_30d": 13,
@@ -6196,7 +6197,7 @@
       "freq_100d": 33,
       "freq_365d": 98,
       "is_gan": false,
-      "gan_risk_gauge": 30.8,
+      "gan_risk_gauge": 34.6,
       "top_pairs": [
         {
           "number": "51",
@@ -6497,19 +6498,19 @@
     },
     "20": {
       "number": "20",
-      "total_hits": 2071,
+      "total_hits": 2072,
       "special_hits": 60,
       "first_seen_date": "2005-10-04",
-      "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 25,
       "average_gap": 3.2,
-      "freq_30d": 5,
-      "freq_60d": 12,
-      "freq_100d": 18,
-      "freq_365d": 90,
+      "freq_30d": 6,
+      "freq_60d": 13,
+      "freq_100d": 19,
+      "freq_365d": 91,
       "is_gan": false,
-      "gan_risk_gauge": 8.0,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "69",
@@ -6554,9 +6555,17 @@
         "2023": 92,
         "2024": 94,
         "2025": 67,
-        "2026": 78
+        "2026": 79
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize3_3"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-24",
           "prizes": [
@@ -6792,15 +6801,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-11",
-          "prizes": [
-            "prize1",
-            "prize5_1"
-          ],
-          "hits": 2,
-          "is_special": false
         }
       ]
     },
@@ -6810,15 +6810,15 @@
       "special_hits": 71,
       "first_seen_date": "2005-10-07",
       "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "days_since_last": 5,
       "max_gap_historical": 28,
       "average_gap": 3.2,
-      "freq_30d": 7,
+      "freq_30d": 6,
       "freq_60d": 10,
       "freq_100d": 20,
       "freq_365d": 100,
       "is_gan": false,
-      "gan_risk_gauge": 14.3,
+      "gan_risk_gauge": 17.9,
       "top_pairs": [
         {
           "number": "32",
@@ -7118,26 +7118,26 @@
       "special_hits": 82,
       "first_seen_date": "2005-10-09",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 30,
       "average_gap": 3.1,
       "freq_30d": 8,
       "freq_60d": 11,
       "freq_100d": 20,
-      "freq_365d": 93,
+      "freq_365d": 92,
       "is_gan": false,
-      "gan_risk_gauge": 3.3,
+      "gan_risk_gauge": 6.7,
       "top_pairs": [
         {
           "number": "52",
           "co_count": 29
         },
         {
-          "number": "13",
-          "co_count": 27
+          "number": "50",
+          "co_count": 26
         },
         {
-          "number": "50",
+          "number": "13",
           "co_count": 26
         },
         {
@@ -7428,15 +7428,15 @@
       "special_hits": 77,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 37,
       "average_gap": 3.2,
       "freq_30d": 11,
       "freq_60d": 22,
-      "freq_100d": 29,
+      "freq_100d": 28,
       "freq_365d": 95,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.7,
       "top_pairs": [
         {
           "number": "52",
@@ -7734,15 +7734,15 @@
       "special_hits": 91,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-21",
-      "days_since_last": 5,
+      "days_since_last": 6,
       "max_gap_historical": 25,
       "average_gap": 3.1,
       "freq_30d": 9,
       "freq_60d": 24,
       "freq_100d": 38,
-      "freq_365d": 104,
+      "freq_365d": 103,
       "is_gan": false,
-      "gan_risk_gauge": 20.0,
+      "gan_risk_gauge": 24.0,
       "top_pairs": [
         {
           "number": "91",
@@ -8038,30 +8038,30 @@
     },
     "25": {
       "number": "25",
-      "total_hits": 2024,
+      "total_hits": 2025,
       "special_hits": 74,
       "first_seen_date": "2005-10-01",
-      "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 24,
       "average_gap": 3.2,
-      "freq_30d": 5,
-      "freq_60d": 15,
-      "freq_100d": 21,
-      "freq_365d": 85,
+      "freq_30d": 6,
+      "freq_60d": 16,
+      "freq_100d": 22,
+      "freq_365d": 86,
       "is_gan": false,
-      "gan_risk_gauge": 8.3,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
+        {
+          "number": "82",
+          "co_count": 26
+        },
         {
           "number": "91",
           "co_count": 26
         },
         {
           "number": "97",
-          "co_count": 25
-        },
-        {
-          "number": "82",
           "co_count": 25
         },
         {
@@ -8095,9 +8095,17 @@
         "2023": 79,
         "2024": 92,
         "2025": 95,
-        "2026": 72
+        "2026": 73
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize5_2"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-24",
           "prizes": [
@@ -8331,14 +8339,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-07-02",
-          "prizes": [
-            "prize3_5"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -8348,7 +8348,7 @@
       "special_hits": 68,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 36,
       "average_gap": 3.2,
       "freq_30d": 6,
@@ -8356,7 +8356,7 @@
       "freq_100d": 25,
       "freq_365d": 85,
       "is_gan": false,
-      "gan_risk_gauge": 2.8,
+      "gan_risk_gauge": 5.6,
       "top_pairs": [
         {
           "number": "09",
@@ -8650,39 +8650,39 @@
     },
     "27": {
       "number": "27",
-      "total_hits": 2047,
+      "total_hits": 2048,
       "special_hits": 71,
       "first_seen_date": "2005-10-03",
-      "last_seen_date": "2026-12-21",
-      "days_since_last": 5,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 27,
       "average_gap": 3.3,
-      "freq_30d": 6,
+      "freq_30d": 7,
       "freq_60d": 10,
-      "freq_100d": 16,
-      "freq_365d": 98,
+      "freq_100d": 17,
+      "freq_365d": 99,
       "is_gan": false,
-      "gan_risk_gauge": 18.5,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "91",
           "co_count": 31
         },
         {
-          "number": "60",
+          "number": "90",
           "co_count": 30
         },
         {
-          "number": "90",
-          "co_count": 29
+          "number": "60",
+          "co_count": 30
         },
         {
           "number": "35",
           "co_count": 28
         },
         {
-          "number": "62",
-          "co_count": 26
+          "number": "81",
+          "co_count": 27
         }
       ],
       "yearly_distribution": {
@@ -8707,9 +8707,17 @@
         "2023": 82,
         "2024": 75,
         "2025": 85,
-        "2026": 83
+        "2026": 84
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize4_2"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-21",
           "prizes": [
@@ -8945,14 +8953,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-07-29",
-          "prizes": [
-            "prize5_2"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -8962,15 +8962,15 @@
       "special_hits": 56,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-13",
-      "days_since_last": 13,
+      "days_since_last": 14,
       "max_gap_historical": 30,
       "average_gap": 3.4,
       "freq_30d": 2,
-      "freq_60d": 12,
+      "freq_60d": 11,
       "freq_100d": 21,
       "freq_365d": 89,
       "is_gan": true,
-      "gan_risk_gauge": 43.3,
+      "gan_risk_gauge": 46.7,
       "top_pairs": [
         {
           "number": "52",
@@ -9264,19 +9264,19 @@
     },
     "29": {
       "number": "29",
-      "total_hits": 2091,
+      "total_hits": 2092,
       "special_hits": 75,
       "first_seen_date": "2005-10-01",
-      "last_seen_date": "2026-12-21",
-      "days_since_last": 5,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 25,
       "average_gap": 3.1,
-      "freq_30d": 10,
-      "freq_60d": 20,
+      "freq_30d": 11,
+      "freq_60d": 21,
       "freq_100d": 25,
-      "freq_365d": 87,
+      "freq_365d": 88,
       "is_gan": false,
-      "gan_risk_gauge": 20.0,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "14",
@@ -9295,8 +9295,8 @@
           "co_count": 25
         },
         {
-          "number": "93",
-          "co_count": 24
+          "number": "62",
+          "co_count": 25
         }
       ],
       "yearly_distribution": {
@@ -9321,9 +9321,17 @@
         "2023": 82,
         "2024": 89,
         "2025": 79,
-        "2026": 71
+        "2026": 72
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize6_1"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-21",
           "prizes": [
@@ -9560,14 +9568,6 @@
           ],
           "hits": 2,
           "is_special": false
-        },
-        {
-          "date": "2026-08-14",
-          "prizes": [
-            "prize5_6"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -9577,15 +9577,15 @@
       "special_hits": 73,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-12",
-      "days_since_last": 14,
+      "days_since_last": 15,
       "max_gap_historical": 29,
       "average_gap": 3.2,
       "freq_30d": 7,
-      "freq_60d": 12,
+      "freq_60d": 11,
       "freq_100d": 20,
       "freq_365d": 91,
       "is_gan": true,
-      "gan_risk_gauge": 48.3,
+      "gan_risk_gauge": 51.7,
       "top_pairs": [
         {
           "number": "99",
@@ -9882,19 +9882,19 @@
     },
     "31": {
       "number": "31",
-      "total_hits": 2086,
+      "total_hits": 2087,
       "special_hits": 61,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-15",
-      "days_since_last": 11,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 38,
       "average_gap": 3.2,
-      "freq_30d": 9,
+      "freq_30d": 10,
       "freq_60d": 16,
-      "freq_100d": 23,
-      "freq_365d": 102,
-      "is_gan": true,
-      "gan_risk_gauge": 28.9,
+      "freq_100d": 24,
+      "freq_365d": 103,
+      "is_gan": false,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "13",
@@ -9939,9 +9939,17 @@
         "2023": 73,
         "2024": 79,
         "2025": 85,
-        "2026": 89
+        "2026": 90
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize5_4"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-15",
           "prizes": [
@@ -10176,14 +10184,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-23",
-          "prizes": [
-            "prize6_1"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -10193,15 +10193,15 @@
       "special_hits": 91,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 26,
       "average_gap": 3.1,
       "freq_30d": 13,
       "freq_60d": 24,
-      "freq_100d": 38,
+      "freq_100d": 35,
       "freq_365d": 116,
       "is_gan": false,
-      "gan_risk_gauge": 3.8,
+      "gan_risk_gauge": 7.7,
       "top_pairs": [
         {
           "number": "91",
@@ -10505,15 +10505,15 @@
       "special_hits": 69,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "days_since_last": 4,
       "max_gap_historical": 30,
       "average_gap": 3.2,
       "freq_30d": 10,
       "freq_60d": 18,
-      "freq_100d": 33,
+      "freq_100d": 32,
       "freq_365d": 107,
       "is_gan": false,
-      "gan_risk_gauge": 10.0,
+      "gan_risk_gauge": 13.3,
       "top_pairs": [
         {
           "number": "52",
@@ -10809,27 +10809,23 @@
     },
     "34": {
       "number": "34",
-      "total_hits": 2000,
+      "total_hits": 2001,
       "special_hits": 85,
       "first_seen_date": "2005-10-10",
-      "last_seen_date": "2026-12-14",
-      "days_since_last": 12,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 34,
       "average_gap": 3.3,
       "freq_30d": 4,
-      "freq_60d": 17,
-      "freq_100d": 33,
+      "freq_60d": 18,
+      "freq_100d": 34,
       "freq_365d": 108,
-      "is_gan": true,
-      "gan_risk_gauge": 35.3,
+      "is_gan": false,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "64",
           "co_count": 31
-        },
-        {
-          "number": "95",
-          "co_count": 30
         },
         {
           "number": "52",
@@ -10840,8 +10836,12 @@
           "co_count": 29
         },
         {
+          "number": "95",
+          "co_count": 29
+        },
+        {
           "number": "88",
-          "co_count": 27
+          "co_count": 28
         }
       ],
       "yearly_distribution": {
@@ -10866,9 +10866,17 @@
         "2023": 86,
         "2024": 66,
         "2025": 88,
-        "2026": 91
+        "2026": 92
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize4_1"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-14",
           "prizes": [
@@ -11103,14 +11111,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-20",
-          "prizes": [
-            "prize3_4"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -11120,7 +11120,7 @@
       "special_hits": 70,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 35,
       "average_gap": 3.3,
       "freq_30d": 9,
@@ -11128,7 +11128,7 @@
       "freq_100d": 37,
       "freq_365d": 100,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.9,
       "top_pairs": [
         {
           "number": "38",
@@ -11429,34 +11429,34 @@
       "special_hits": 105,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 27,
       "average_gap": 3.1,
-      "freq_30d": 7,
+      "freq_30d": 6,
       "freq_60d": 13,
-      "freq_100d": 17,
-      "freq_365d": 90,
+      "freq_100d": 16,
+      "freq_365d": 88,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.7,
       "top_pairs": [
         {
           "number": "92",
           "co_count": 28
         },
         {
-          "number": "83",
+          "number": "52",
           "co_count": 25
         },
         {
-          "number": "52",
-          "co_count": 25
+          "number": "83",
+          "co_count": 24
         },
         {
           "number": "97",
           "co_count": 24
         },
         {
-          "number": "69",
+          "number": "27",
           "co_count": 24
         }
       ],
@@ -11736,34 +11736,34 @@
       "special_hits": 68,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "days_since_last": 5,
       "max_gap_historical": 25,
       "average_gap": 3.2,
-      "freq_30d": 9,
+      "freq_30d": 8,
       "freq_60d": 14,
-      "freq_100d": 30,
-      "freq_365d": 103,
+      "freq_100d": 28,
+      "freq_365d": 102,
       "is_gan": false,
-      "gan_risk_gauge": 16.0,
+      "gan_risk_gauge": 20.0,
       "top_pairs": [
         {
           "number": "95",
-          "co_count": 29
-        },
-        {
-          "number": "69",
           "co_count": 28
-        },
-        {
-          "number": "91",
-          "co_count": 27
         },
         {
           "number": "64",
           "co_count": 27
         },
         {
-          "number": "38",
+          "number": "91",
+          "co_count": 27
+        },
+        {
+          "number": "69",
+          "co_count": 27
+        },
+        {
+          "number": "50",
           "co_count": 27
         }
       ],
@@ -12042,19 +12042,19 @@
       "special_hits": 83,
       "first_seen_date": "2005-10-06",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 26,
       "average_gap": 3.0,
       "freq_30d": 10,
       "freq_60d": 13,
       "freq_100d": 24,
-      "freq_365d": 100,
+      "freq_365d": 99,
       "is_gan": false,
-      "gan_risk_gauge": 3.8,
+      "gan_risk_gauge": 7.7,
       "top_pairs": [
         {
           "number": "48",
-          "co_count": 33
+          "co_count": 32
         },
         {
           "number": "35",
@@ -12069,8 +12069,8 @@
           "co_count": 28
         },
         {
-          "number": "13",
-          "co_count": 28
+          "number": "45",
+          "co_count": 27
         }
       ],
       "yearly_distribution": {
@@ -12344,19 +12344,19 @@
     },
     "39": {
       "number": "39",
-      "total_hits": 2058,
+      "total_hits": 2059,
       "special_hits": 96,
       "first_seen_date": "2005-10-01",
-      "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 38,
       "average_gap": 3.2,
       "freq_30d": 12,
       "freq_60d": 17,
-      "freq_100d": 26,
-      "freq_365d": 94,
+      "freq_100d": 27,
+      "freq_365d": 95,
       "is_gan": false,
-      "gan_risk_gauge": 2.6,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "52",
@@ -12375,8 +12375,8 @@
           "co_count": 26
         },
         {
-          "number": "50",
-          "co_count": 24
+          "number": "41",
+          "co_count": 25
         }
       ],
       "yearly_distribution": {
@@ -12401,9 +12401,17 @@
         "2023": 82,
         "2024": 94,
         "2025": 90,
-        "2026": 79
+        "2026": 80
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize7_2"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-25",
           "prizes": [
@@ -12640,14 +12648,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-05",
-          "prizes": [
-            "prize6_3"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -12657,15 +12657,15 @@
       "special_hits": 57,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-18",
-      "days_since_last": 8,
+      "days_since_last": 9,
       "max_gap_historical": 31,
       "average_gap": 3.2,
       "freq_30d": 8,
       "freq_60d": 18,
-      "freq_100d": 28,
+      "freq_100d": 27,
       "freq_365d": 100,
       "is_gan": false,
-      "gan_risk_gauge": 25.8,
+      "gan_risk_gauge": 29.0,
       "top_pairs": [
         {
           "number": "64",
@@ -12962,19 +12962,19 @@
     },
     "41": {
       "number": "41",
-      "total_hits": 2088,
+      "total_hits": 2089,
       "special_hits": 67,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-18",
-      "days_since_last": 8,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 32,
       "average_gap": 3.2,
       "freq_30d": 11,
-      "freq_60d": 16,
-      "freq_100d": 28,
-      "freq_365d": 97,
+      "freq_60d": 15,
+      "freq_100d": 29,
+      "freq_365d": 98,
       "is_gan": false,
-      "gan_risk_gauge": 25.0,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "52",
@@ -12989,11 +12989,11 @@
           "co_count": 26
         },
         {
-          "number": "97",
-          "co_count": 25
+          "number": "27",
+          "co_count": 26
         },
         {
-          "number": "27",
+          "number": "39",
           "co_count": 25
         }
       ],
@@ -13019,9 +13019,17 @@
         "2023": 83,
         "2024": 87,
         "2025": 77,
-        "2026": 81
+        "2026": 82
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize2_2"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-18",
           "prizes": [
@@ -13261,14 +13269,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-03",
-          "prizes": [
-            "prize1"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -13278,15 +13278,15 @@
       "special_hits": 71,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 25,
       "average_gap": 3.2,
-      "freq_30d": 11,
+      "freq_30d": 10,
       "freq_60d": 14,
-      "freq_100d": 25,
+      "freq_100d": 24,
       "freq_365d": 97,
       "is_gan": false,
-      "gan_risk_gauge": 8.0,
+      "gan_risk_gauge": 12.0,
       "top_pairs": [
         {
           "number": "50",
@@ -13584,15 +13584,15 @@
       "special_hits": 78,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-20",
-      "days_since_last": 6,
+      "days_since_last": 7,
       "max_gap_historical": 30,
       "average_gap": 3.1,
-      "freq_30d": 11,
+      "freq_30d": 10,
       "freq_60d": 15,
       "freq_100d": 26,
       "freq_365d": 93,
       "is_gan": false,
-      "gan_risk_gauge": 20.0,
+      "gan_risk_gauge": 23.3,
       "top_pairs": [
         {
           "number": "81",
@@ -13893,7 +13893,7 @@
       "special_hits": 74,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 30,
       "average_gap": 3.1,
       "freq_30d": 7,
@@ -13901,7 +13901,7 @@
       "freq_100d": 29,
       "freq_365d": 99,
       "is_gan": false,
-      "gan_risk_gauge": 6.7,
+      "gan_risk_gauge": 10.0,
       "top_pairs": [
         {
           "number": "54",
@@ -14201,15 +14201,15 @@
       "special_hits": 74,
       "first_seen_date": "2005-10-09",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 34,
       "average_gap": 3.3,
       "freq_30d": 6,
       "freq_60d": 17,
-      "freq_100d": 35,
+      "freq_100d": 33,
       "freq_365d": 107,
       "is_gan": false,
-      "gan_risk_gauge": 5.9,
+      "gan_risk_gauge": 8.8,
       "top_pairs": [
         {
           "number": "94",
@@ -14511,15 +14511,15 @@
       "special_hits": 73,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "days_since_last": 5,
       "max_gap_historical": 28,
       "average_gap": 3.2,
       "freq_30d": 7,
       "freq_60d": 17,
-      "freq_100d": 30,
+      "freq_100d": 29,
       "freq_365d": 100,
       "is_gan": false,
-      "gan_risk_gauge": 14.3,
+      "gan_risk_gauge": 17.9,
       "top_pairs": [
         {
           "number": "91",
@@ -14822,15 +14822,15 @@
       "special_hits": 73,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 29,
       "average_gap": 3.2,
-      "freq_30d": 8,
+      "freq_30d": 7,
       "freq_60d": 15,
       "freq_100d": 24,
       "freq_365d": 93,
       "is_gan": false,
-      "gan_risk_gauge": 6.9,
+      "gan_risk_gauge": 10.3,
       "top_pairs": [
         {
           "number": "64",
@@ -15131,23 +15131,23 @@
       "special_hits": 84,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 30,
       "average_gap": 3.2,
       "freq_30d": 8,
-      "freq_60d": 20,
+      "freq_60d": 19,
       "freq_100d": 33,
-      "freq_365d": 110,
+      "freq_365d": 108,
       "is_gan": false,
-      "gan_risk_gauge": 3.3,
+      "gan_risk_gauge": 6.7,
       "top_pairs": [
-        {
-          "number": "38",
-          "co_count": 33
-        },
         {
           "number": "52",
           "co_count": 33
+        },
+        {
+          "number": "38",
+          "co_count": 32
         },
         {
           "number": "91",
@@ -15437,15 +15437,15 @@
       "special_hits": 74,
       "first_seen_date": "2005-10-11",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 25,
       "average_gap": 3.1,
       "freq_30d": 12,
-      "freq_60d": 23,
+      "freq_60d": 22,
       "freq_100d": 31,
       "freq_365d": 102,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 4.0,
       "top_pairs": [
         {
           "number": "52",
@@ -15746,15 +15746,15 @@
       "special_hits": 66,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 26,
       "average_gap": 3.4,
-      "freq_30d": 7,
-      "freq_60d": 15,
+      "freq_30d": 6,
+      "freq_60d": 14,
       "freq_100d": 26,
       "freq_365d": 103,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.8,
       "top_pairs": [
         {
           "number": "94",
@@ -16053,7 +16053,7 @@
       "special_hits": 71,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 26,
       "average_gap": 3.5,
       "freq_30d": 5,
@@ -16061,7 +16061,7 @@
       "freq_100d": 30,
       "freq_365d": 116,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.8,
       "top_pairs": [
         {
           "number": "77",
@@ -16363,15 +16363,15 @@
       "special_hits": 76,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 24,
       "average_gap": 3.0,
       "freq_30d": 9,
-      "freq_60d": 24,
+      "freq_60d": 23,
       "freq_100d": 34,
       "freq_365d": 130,
       "is_gan": false,
-      "gan_risk_gauge": 4.2,
+      "gan_risk_gauge": 8.3,
       "top_pairs": [
         {
           "number": "83",
@@ -16667,17 +16667,17 @@
     },
     "53": {
       "number": "53",
-      "total_hits": 2057,
+      "total_hits": 2058,
       "special_hits": 71,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-27",
       "days_since_last": 0,
       "max_gap_historical": 30,
       "average_gap": 3.2,
       "freq_30d": 9,
-      "freq_60d": 19,
+      "freq_60d": 20,
       "freq_100d": 36,
-      "freq_365d": 94,
+      "freq_365d": 95,
       "is_gan": false,
       "gan_risk_gauge": 0.0,
       "top_pairs": [
@@ -16724,9 +16724,17 @@
         "2023": 78,
         "2024": 92,
         "2025": 98,
-        "2026": 79
+        "2026": 80
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize6_2"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-26",
           "prizes": [
@@ -16963,14 +16971,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-24",
-          "prizes": [
-            "prize2_1"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -16980,7 +16980,7 @@
       "special_hits": 87,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "days_since_last": 4,
       "max_gap_historical": 25,
       "average_gap": 3.1,
       "freq_30d": 11,
@@ -16988,7 +16988,7 @@
       "freq_100d": 25,
       "freq_365d": 108,
       "is_gan": false,
-      "gan_risk_gauge": 12.0,
+      "gan_risk_gauge": 16.0,
       "top_pairs": [
         {
           "number": "13",
@@ -17288,27 +17288,19 @@
       "special_hits": 78,
       "first_seen_date": "2005-10-07",
       "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "days_since_last": 4,
       "max_gap_historical": 42,
       "average_gap": 3.3,
       "freq_30d": 10,
       "freq_60d": 14,
       "freq_100d": 26,
-      "freq_365d": 91,
+      "freq_365d": 90,
       "is_gan": false,
-      "gan_risk_gauge": 7.1,
+      "gan_risk_gauge": 9.5,
       "top_pairs": [
         {
           "number": "14",
           "co_count": 29
-        },
-        {
-          "number": "98",
-          "co_count": 26
-        },
-        {
-          "number": "83",
-          "co_count": 26
         },
         {
           "number": "90",
@@ -17317,6 +17309,14 @@
         {
           "number": "54",
           "co_count": 26
+        },
+        {
+          "number": "04",
+          "co_count": 26
+        },
+        {
+          "number": "83",
+          "co_count": 25
         }
       ],
       "yearly_distribution": {
@@ -17595,15 +17595,15 @@
       "special_hits": 76,
       "first_seen_date": "2005-10-07",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 24,
       "average_gap": 3.2,
-      "freq_30d": 10,
+      "freq_30d": 9,
       "freq_60d": 17,
-      "freq_100d": 30,
+      "freq_100d": 29,
       "freq_365d": 97,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 4.2,
       "top_pairs": [
         {
           "number": "73",
@@ -17896,19 +17896,19 @@
     },
     "57": {
       "number": "57",
-      "total_hits": 2069,
+      "total_hits": 2070,
       "special_hits": 79,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 30,
       "average_gap": 3.2,
-      "freq_30d": 6,
-      "freq_60d": 15,
-      "freq_100d": 23,
-      "freq_365d": 98,
+      "freq_30d": 7,
+      "freq_60d": 16,
+      "freq_100d": 24,
+      "freq_365d": 99,
       "is_gan": false,
-      "gan_risk_gauge": 10.0,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "73",
@@ -17953,9 +17953,17 @@
         "2023": 92,
         "2024": 76,
         "2025": 98,
-        "2026": 86
+        "2026": 87
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize5_6"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-23",
           "prizes": [
@@ -18189,14 +18197,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-10",
-          "prizes": [
-            "special"
-          ],
-          "hits": 1,
-          "is_special": true
         }
       ]
     },
@@ -18206,15 +18206,15 @@
       "special_hits": 67,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 35,
       "average_gap": 3.3,
       "freq_30d": 5,
-      "freq_60d": 9,
+      "freq_60d": 8,
       "freq_100d": 15,
-      "freq_365d": 81,
+      "freq_365d": 80,
       "is_gan": false,
-      "gan_risk_gauge": 5.7,
+      "gan_risk_gauge": 8.6,
       "top_pairs": [
         {
           "number": "52",
@@ -18222,18 +18222,18 @@
         },
         {
           "number": "60",
-          "co_count": 26
+          "co_count": 25
         },
         {
           "number": "73",
           "co_count": 24
         },
         {
-          "number": "37",
-          "co_count": 24
+          "number": "75",
+          "co_count": 23
         },
         {
-          "number": "69",
+          "number": "37",
           "co_count": 23
         }
       ],
@@ -18507,26 +18507,26 @@
     },
     "59": {
       "number": "59",
-      "total_hits": 2141,
+      "total_hits": 2142,
       "special_hits": 82,
       "first_seen_date": "2005-10-03",
-      "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 24,
       "average_gap": 3.1,
-      "freq_30d": 8,
-      "freq_60d": 15,
-      "freq_100d": 27,
+      "freq_30d": 9,
+      "freq_60d": 16,
+      "freq_100d": 28,
       "freq_365d": 89,
       "is_gan": false,
-      "gan_risk_gauge": 4.2,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "32",
           "co_count": 29
         },
         {
-          "number": "70",
+          "number": "82",
           "co_count": 27
         },
         {
@@ -18534,12 +18534,12 @@
           "co_count": 27
         },
         {
-          "number": "82",
-          "co_count": 26
+          "number": "70",
+          "co_count": 27
         },
         {
           "number": "31",
-          "co_count": 25
+          "co_count": 26
         }
       ],
       "yearly_distribution": {
@@ -18564,9 +18564,17 @@
         "2023": 78,
         "2024": 97,
         "2025": 75,
-        "2026": 78
+        "2026": 79
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize7_3"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-25",
           "prizes": [
@@ -18800,15 +18808,6 @@
           ],
           "hits": 2,
           "is_special": false
-        },
-        {
-          "date": "2026-08-20",
-          "prizes": [
-            "prize3_3",
-            "prize5_3"
-          ],
-          "hits": 2,
-          "is_special": false
         }
       ]
     },
@@ -18818,15 +18817,15 @@
       "special_hits": 92,
       "first_seen_date": "2005-10-07",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 26,
       "average_gap": 3.3,
       "freq_30d": 10,
       "freq_60d": 19,
       "freq_100d": 27,
-      "freq_365d": 111,
+      "freq_365d": 110,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.8,
       "top_pairs": [
         {
           "number": "14",
@@ -19129,15 +19128,15 @@
       "special_hits": 69,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "days_since_last": 4,
       "max_gap_historical": 35,
       "average_gap": 3.2,
       "freq_30d": 9,
-      "freq_60d": 17,
+      "freq_60d": 15,
       "freq_100d": 28,
-      "freq_365d": 102,
+      "freq_365d": 101,
       "is_gan": false,
-      "gan_risk_gauge": 8.6,
+      "gan_risk_gauge": 11.4,
       "top_pairs": [
         {
           "number": "91",
@@ -19156,7 +19155,7 @@
           "co_count": 28
         },
         {
-          "number": "60",
+          "number": "52",
           "co_count": 28
         }
       ],
@@ -19434,19 +19433,19 @@
     },
     "62": {
       "number": "62",
-      "total_hits": 2207,
+      "total_hits": 2208,
       "special_hits": 81,
       "first_seen_date": "2005-10-06",
-      "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 28,
       "average_gap": 3.0,
-      "freq_30d": 9,
-      "freq_60d": 18,
-      "freq_100d": 26,
-      "freq_365d": 105,
+      "freq_30d": 10,
+      "freq_60d": 19,
+      "freq_100d": 27,
+      "freq_365d": 106,
       "is_gan": false,
-      "gan_risk_gauge": 3.6,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "17",
@@ -19491,9 +19490,17 @@
         "2023": 102,
         "2024": 85,
         "2025": 96,
-        "2026": 90
+        "2026": 91
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize5_1"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-25",
           "prizes": [
@@ -19729,14 +19736,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-01",
-          "prizes": [
-            "prize5_3"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -19746,7 +19745,7 @@
       "special_hits": 74,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 30,
       "average_gap": 3.1,
       "freq_30d": 9,
@@ -19754,7 +19753,7 @@
       "freq_100d": 33,
       "freq_365d": 103,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.3,
       "top_pairs": [
         {
           "number": "90",
@@ -20055,15 +20054,15 @@
       "special_hits": 80,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-19",
-      "days_since_last": 7,
+      "days_since_last": 8,
       "max_gap_historical": 25,
       "average_gap": 3.1,
-      "freq_30d": 7,
+      "freq_30d": 6,
       "freq_60d": 16,
       "freq_100d": 26,
       "freq_365d": 105,
       "is_gan": false,
-      "gan_risk_gauge": 28.0,
+      "gan_risk_gauge": 32.0,
       "top_pairs": [
         {
           "number": "09",
@@ -20359,19 +20358,19 @@
     },
     "65": {
       "number": "65",
-      "total_hits": 2053,
+      "total_hits": 2054,
       "special_hits": 97,
       "first_seen_date": "2005-10-08",
-      "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 29,
       "average_gap": 3.2,
-      "freq_30d": 8,
-      "freq_60d": 17,
-      "freq_100d": 27,
-      "freq_365d": 92,
+      "freq_30d": 9,
+      "freq_60d": 18,
+      "freq_100d": 28,
+      "freq_365d": 93,
       "is_gan": false,
-      "gan_risk_gauge": 6.9,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "33",
@@ -20387,10 +20386,10 @@
         },
         {
           "number": "62",
-          "co_count": 26
+          "co_count": 27
         },
         {
-          "number": "13",
+          "number": "82",
           "co_count": 26
         }
       ],
@@ -20416,9 +20415,17 @@
         "2023": 83,
         "2024": 88,
         "2025": 86,
-        "2026": 82
+        "2026": 83
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize7_4"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-24",
           "prizes": [
@@ -20651,14 +20658,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-22",
-          "prizes": [
-            "prize4_4"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -20668,7 +20667,7 @@
       "special_hits": 88,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 29,
       "average_gap": 3.1,
       "freq_30d": 13,
@@ -20676,7 +20675,7 @@
       "freq_100d": 31,
       "freq_365d": 96,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.4,
       "top_pairs": [
         {
           "number": "69",
@@ -20977,15 +20976,15 @@
       "special_hits": 77,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 26,
       "average_gap": 3.2,
-      "freq_30d": 7,
+      "freq_30d": 6,
       "freq_60d": 15,
-      "freq_100d": 31,
-      "freq_365d": 95,
+      "freq_100d": 29,
+      "freq_365d": 94,
       "is_gan": false,
-      "gan_risk_gauge": 3.8,
+      "gan_risk_gauge": 7.7,
       "top_pairs": [
         {
           "number": "63",
@@ -20997,14 +20996,14 @@
         },
         {
           "number": "34",
-          "co_count": 27
-        },
-        {
-          "number": "39",
           "co_count": 26
         },
         {
-          "number": "13",
+          "number": "32",
+          "co_count": 26
+        },
+        {
+          "number": "39",
           "co_count": 26
         }
       ],
@@ -21282,19 +21281,19 @@
     },
     "68": {
       "number": "68",
-      "total_hits": 2114,
-      "special_hits": 82,
+      "total_hits": 2115,
+      "special_hits": 83,
       "first_seen_date": "2005-10-12",
-      "last_seen_date": "2026-12-11",
-      "days_since_last": 15,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 27,
       "average_gap": 3.1,
-      "freq_30d": 5,
+      "freq_30d": 6,
       "freq_60d": 13,
-      "freq_100d": 23,
-      "freq_365d": 95,
-      "is_gan": true,
-      "gan_risk_gauge": 55.6,
+      "freq_100d": 24,
+      "freq_365d": 96,
+      "is_gan": false,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "61",
@@ -21339,9 +21338,17 @@
         "2023": 94,
         "2024": 71,
         "2025": 104,
-        "2026": 87
+        "2026": 88
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "special"
+          ],
+          "hits": 1,
+          "is_special": true
+        },
         {
           "date": "2026-12-11",
           "prizes": [
@@ -21576,14 +21583,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-09",
-          "prizes": [
-            "prize6_1"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -21593,15 +21592,15 @@
       "special_hits": 63,
       "first_seen_date": "2005-10-08",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 32,
       "average_gap": 3.4,
       "freq_30d": 8,
       "freq_60d": 17,
       "freq_100d": 28,
-      "freq_365d": 107,
+      "freq_365d": 106,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.1,
       "top_pairs": [
         {
           "number": "91",
@@ -21609,7 +21608,7 @@
         },
         {
           "number": "13",
-          "co_count": 33
+          "co_count": 32
         },
         {
           "number": "76",
@@ -21899,7 +21898,7 @@
       "special_hits": 99,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 30,
       "average_gap": 3.1,
       "freq_30d": 9,
@@ -21907,7 +21906,7 @@
       "freq_100d": 30,
       "freq_365d": 96,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.3,
       "top_pairs": [
         {
           "number": "31",
@@ -22206,15 +22205,15 @@
       "special_hits": 80,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 30,
       "average_gap": 3.2,
-      "freq_30d": 13,
+      "freq_30d": 12,
       "freq_60d": 21,
       "freq_100d": 32,
       "freq_365d": 91,
       "is_gan": false,
-      "gan_risk_gauge": 3.3,
+      "gan_risk_gauge": 6.7,
       "top_pairs": [
         {
           "number": "48",
@@ -22514,15 +22513,15 @@
       "special_hits": 64,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-17",
-      "days_since_last": 9,
+      "days_since_last": 10,
       "max_gap_historical": 29,
       "average_gap": 3.1,
       "freq_30d": 4,
       "freq_60d": 11,
       "freq_100d": 25,
       "freq_365d": 90,
-      "is_gan": false,
-      "gan_risk_gauge": 31.0,
+      "is_gan": true,
+      "gan_risk_gauge": 34.5,
       "top_pairs": [
         {
           "number": "94",
@@ -22824,15 +22823,15 @@
       "special_hits": 69,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "days_since_last": 5,
       "max_gap_historical": 36,
       "average_gap": 3.2,
       "freq_30d": 8,
-      "freq_60d": 15,
+      "freq_60d": 14,
       "freq_100d": 24,
       "freq_365d": 102,
       "is_gan": false,
-      "gan_risk_gauge": 11.1,
+      "gan_risk_gauge": 13.9,
       "top_pairs": [
         {
           "number": "14",
@@ -23125,19 +23124,19 @@
     },
     "74": {
       "number": "74",
-      "total_hits": 2029,
+      "total_hits": 2030,
       "special_hits": 63,
       "first_seen_date": "2005-10-05",
-      "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 36,
       "average_gap": 3.3,
-      "freq_30d": 9,
-      "freq_60d": 12,
-      "freq_100d": 23,
-      "freq_365d": 90,
+      "freq_30d": 10,
+      "freq_60d": 13,
+      "freq_100d": 24,
+      "freq_365d": 91,
       "is_gan": false,
-      "gan_risk_gauge": 5.6,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "99",
@@ -23182,9 +23181,17 @@
         "2023": 91,
         "2024": 80,
         "2025": 87,
-        "2026": 77
+        "2026": 78
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize2_1"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-24",
           "prizes": [
@@ -23419,14 +23426,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-07-24",
-          "prizes": [
-            "prize6_1"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -23436,15 +23435,15 @@
       "special_hits": 72,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "days_since_last": 4,
       "max_gap_historical": 24,
       "average_gap": 3.1,
       "freq_30d": 8,
-      "freq_60d": 16,
+      "freq_60d": 14,
       "freq_100d": 38,
       "freq_365d": 100,
       "is_gan": false,
-      "gan_risk_gauge": 12.5,
+      "gan_risk_gauge": 16.7,
       "top_pairs": [
         {
           "number": "90",
@@ -23746,15 +23745,15 @@
       "special_hits": 75,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 25,
       "average_gap": 3.1,
       "freq_30d": 7,
       "freq_60d": 17,
-      "freq_100d": 28,
+      "freq_100d": 27,
       "freq_365d": 92,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 4.0,
       "top_pairs": [
         {
           "number": "69",
@@ -24052,15 +24051,15 @@
       "special_hits": 81,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "days_since_last": 5,
       "max_gap_historical": 27,
       "average_gap": 3.3,
       "freq_30d": 8,
       "freq_60d": 13,
-      "freq_100d": 24,
+      "freq_100d": 23,
       "freq_365d": 102,
       "is_gan": false,
-      "gan_risk_gauge": 14.8,
+      "gan_risk_gauge": 18.5,
       "top_pairs": [
         {
           "number": "51",
@@ -24359,19 +24358,19 @@
       "special_hits": 77,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 33,
       "average_gap": 3.2,
       "freq_30d": 9,
       "freq_60d": 18,
       "freq_100d": 27,
-      "freq_365d": 85,
+      "freq_365d": 84,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.0,
       "top_pairs": [
         {
           "number": "84",
-          "co_count": 28
+          "co_count": 27
         },
         {
           "number": "14",
@@ -24383,10 +24382,10 @@
         },
         {
           "number": "95",
-          "co_count": 24
+          "co_count": 23
         },
         {
-          "number": "58",
+          "number": "52",
           "co_count": 23
         }
       ],
@@ -24668,15 +24667,15 @@
       "special_hits": 76,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 23,
       "average_gap": 3.1,
       "freq_30d": 5,
       "freq_60d": 15,
-      "freq_100d": 28,
+      "freq_100d": 27,
       "freq_365d": 95,
       "is_gan": false,
-      "gan_risk_gauge": 8.7,
+      "gan_risk_gauge": 13.0,
       "top_pairs": [
         {
           "number": "45",
@@ -24973,7 +24972,7 @@
       "special_hits": 72,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 40,
       "average_gap": 3.3,
       "freq_30d": 4,
@@ -24981,7 +24980,7 @@
       "freq_100d": 14,
       "freq_365d": 89,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.5,
       "top_pairs": [
         {
           "number": "09",
@@ -25278,16 +25277,16 @@
     },
     "81": {
       "number": "81",
-      "total_hits": 2045,
+      "total_hits": 2046,
       "special_hits": 75,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-26",
+      "last_seen_date": "2026-12-27",
       "days_since_last": 0,
       "max_gap_historical": 27,
       "average_gap": 3.2,
-      "freq_30d": 11,
-      "freq_60d": 18,
-      "freq_100d": 29,
+      "freq_30d": 12,
+      "freq_60d": 19,
+      "freq_100d": 30,
       "freq_365d": 108,
       "is_gan": false,
       "gan_risk_gauge": 0.0,
@@ -25297,7 +25296,7 @@
           "co_count": 30
         },
         {
-          "number": "91",
+          "number": "82",
           "co_count": 29
         },
         {
@@ -25305,8 +25304,8 @@
           "co_count": 29
         },
         {
-          "number": "94",
-          "co_count": 28
+          "number": "91",
+          "co_count": 29
         },
         {
           "number": "63",
@@ -25335,9 +25334,17 @@
         "2023": 81,
         "2024": 91,
         "2025": 89,
-        "2026": 93
+        "2026": 94
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize1"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-26",
           "prizes": [
@@ -25571,35 +25578,27 @@
           ],
           "hits": 1,
           "is_special": true
-        },
-        {
-          "date": "2026-08-29",
-          "prizes": [
-            "prize2_2"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
     "82": {
       "number": "82",
-      "total_hits": 2027,
+      "total_hits": 2029,
       "special_hits": 85,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 26,
       "average_gap": 3.3,
-      "freq_30d": 8,
-      "freq_60d": 13,
-      "freq_100d": 25,
-      "freq_365d": 91,
+      "freq_30d": 10,
+      "freq_60d": 15,
+      "freq_100d": 26,
+      "freq_365d": 93,
       "is_gan": false,
-      "gan_risk_gauge": 7.7,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
-          "number": "13",
+          "number": "81",
           "co_count": 29
         },
         {
@@ -25607,8 +25606,8 @@
           "co_count": 29
         },
         {
-          "number": "81",
-          "co_count": 28
+          "number": "13",
+          "co_count": 29
         },
         {
           "number": "92",
@@ -25616,7 +25615,7 @@
         },
         {
           "number": "59",
-          "co_count": 26
+          "co_count": 27
         }
       ],
       "yearly_distribution": {
@@ -25641,9 +25640,18 @@
         "2023": 92,
         "2024": 85,
         "2025": 87,
-        "2026": 79
+        "2026": 80
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize3_5",
+            "prize4_3"
+          ],
+          "hits": 2,
+          "is_special": false
+        },
         {
           "date": "2026-12-24",
           "prizes": [
@@ -25876,14 +25884,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-18",
-          "prizes": [
-            "prize6_2"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -25893,15 +25893,15 @@
       "special_hits": 76,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 27,
       "average_gap": 3.3,
-      "freq_30d": 5,
-      "freq_60d": 19,
+      "freq_30d": 4,
+      "freq_60d": 18,
       "freq_100d": 25,
-      "freq_365d": 109,
+      "freq_365d": 108,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.7,
       "top_pairs": [
         {
           "number": "52",
@@ -25912,15 +25912,15 @@
           "co_count": 31
         },
         {
-          "number": "17",
-          "co_count": 29
-        },
-        {
           "number": "06",
           "co_count": 29
         },
         {
           "number": "74",
+          "co_count": 28
+        },
+        {
+          "number": "50",
           "co_count": 28
         }
       ],
@@ -26204,34 +26204,34 @@
       "special_hits": 68,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-20",
-      "days_since_last": 6,
+      "days_since_last": 7,
       "max_gap_historical": 29,
       "average_gap": 3.2,
       "freq_30d": 6,
       "freq_60d": 13,
       "freq_100d": 21,
-      "freq_365d": 93,
+      "freq_365d": 92,
       "is_gan": false,
-      "gan_risk_gauge": 20.7,
+      "gan_risk_gauge": 24.1,
       "top_pairs": [
         {
           "number": "32",
           "co_count": 29
         },
         {
-          "number": "78",
+          "number": "62",
           "co_count": 28
         },
         {
-          "number": "62",
-          "co_count": 28
+          "number": "78",
+          "co_count": 27
         },
         {
           "number": "52",
           "co_count": 27
         },
         {
-          "number": "60",
+          "number": "19",
           "co_count": 27
         }
       ],
@@ -26509,15 +26509,15 @@
       "special_hits": 77,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "days_since_last": 2,
       "max_gap_historical": 32,
       "average_gap": 3.2,
       "freq_30d": 10,
-      "freq_60d": 16,
+      "freq_60d": 15,
       "freq_100d": 30,
       "freq_365d": 100,
       "is_gan": false,
-      "gan_risk_gauge": 3.1,
+      "gan_risk_gauge": 6.2,
       "top_pairs": [
         {
           "number": "92",
@@ -26816,7 +26816,7 @@
       "special_hits": 75,
       "first_seen_date": "2005-10-06",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 28,
       "average_gap": 3.1,
       "freq_30d": 6,
@@ -26824,7 +26824,7 @@
       "freq_100d": 28,
       "freq_365d": 92,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.6,
       "top_pairs": [
         {
           "number": "83",
@@ -27122,7 +27122,7 @@
       "special_hits": 69,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-19",
-      "days_since_last": 7,
+      "days_since_last": 8,
       "max_gap_historical": 23,
       "average_gap": 3.2,
       "freq_30d": 5,
@@ -27130,7 +27130,7 @@
       "freq_100d": 24,
       "freq_365d": 103,
       "is_gan": false,
-      "gan_risk_gauge": 30.4,
+      "gan_risk_gauge": 34.8,
       "top_pairs": [
         {
           "number": "91",
@@ -27430,19 +27430,19 @@
     },
     "88": {
       "number": "88",
-      "total_hits": 2107,
+      "total_hits": 2108,
       "special_hits": 79,
       "first_seen_date": "2005-10-01",
-      "last_seen_date": "2026-12-22",
-      "days_since_last": 4,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 26,
       "average_gap": 3.1,
-      "freq_30d": 8,
+      "freq_30d": 9,
       "freq_60d": 17,
-      "freq_100d": 27,
-      "freq_365d": 96,
+      "freq_100d": 28,
+      "freq_365d": 97,
       "is_gan": false,
-      "gan_risk_gauge": 15.4,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "76",
@@ -27457,11 +27457,11 @@
           "co_count": 28
         },
         {
-          "number": "64",
-          "co_count": 27
+          "number": "34",
+          "co_count": 28
         },
         {
-          "number": "34",
+          "number": "64",
           "co_count": 27
         }
       ],
@@ -27487,9 +27487,17 @@
         "2023": 92,
         "2024": 68,
         "2025": 101,
-        "2026": 82
+        "2026": 83
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize4_4"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-22",
           "prizes": [
@@ -27725,14 +27733,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-03",
-          "prizes": [
-            "prize3_6"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -27742,15 +27742,15 @@
       "special_hits": 78,
       "first_seen_date": "2005-10-05",
       "last_seen_date": "2026-12-17",
-      "days_since_last": 9,
+      "days_since_last": 10,
       "max_gap_historical": 31,
       "average_gap": 3.3,
       "freq_30d": 6,
       "freq_60d": 16,
       "freq_100d": 29,
       "freq_365d": 98,
-      "is_gan": false,
-      "gan_risk_gauge": 29.0,
+      "is_gan": true,
+      "gan_risk_gauge": 32.3,
       "top_pairs": [
         {
           "number": "50",
@@ -28047,19 +28047,19 @@
     },
     "90": {
       "number": "90",
-      "total_hits": 2052,
+      "total_hits": 2053,
       "special_hits": 72,
       "first_seen_date": "2005-10-09",
-      "last_seen_date": "2026-12-15",
-      "days_since_last": 11,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 24,
       "average_gap": 3.2,
-      "freq_30d": 4,
+      "freq_30d": 5,
       "freq_60d": 13,
-      "freq_100d": 24,
-      "freq_365d": 102,
-      "is_gan": true,
-      "gan_risk_gauge": 45.8,
+      "freq_100d": 25,
+      "freq_365d": 103,
+      "is_gan": false,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "52",
@@ -28074,11 +28074,11 @@
           "co_count": 31
         },
         {
-          "number": "73",
-          "co_count": 29
+          "number": "27",
+          "co_count": 30
         },
         {
-          "number": "27",
+          "number": "73",
           "co_count": 29
         }
       ],
@@ -28104,9 +28104,17 @@
         "2023": 80,
         "2024": 108,
         "2025": 79,
-        "2026": 89
+        "2026": 90
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize3_2"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-15",
           "prizes": [
@@ -28340,14 +28348,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-08-17",
-          "prizes": [
-            "prize3_5"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -28357,7 +28357,7 @@
       "special_hits": 89,
       "first_seen_date": "2005-10-14",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 31,
       "average_gap": 3.3,
       "freq_30d": 7,
@@ -28365,7 +28365,7 @@
       "freq_100d": 31,
       "freq_365d": 126,
       "is_gan": false,
-      "gan_risk_gauge": 6.5,
+      "gan_risk_gauge": 9.7,
       "top_pairs": [
         {
           "number": "32",
@@ -28665,15 +28665,15 @@
       "special_hits": 74,
       "first_seen_date": "2005-10-02",
       "last_seen_date": "2026-12-19",
-      "days_since_last": 7,
+      "days_since_last": 8,
       "max_gap_historical": 31,
       "average_gap": 3.1,
-      "freq_30d": 10,
+      "freq_30d": 9,
       "freq_60d": 23,
-      "freq_100d": 36,
+      "freq_100d": 35,
       "freq_365d": 118,
       "is_gan": false,
-      "gan_risk_gauge": 22.6,
+      "gan_risk_gauge": 25.8,
       "top_pairs": [
         {
           "number": "31",
@@ -28977,15 +28977,15 @@
       "special_hits": 73,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 23,
       "average_gap": 3.1,
-      "freq_30d": 13,
+      "freq_30d": 12,
       "freq_60d": 20,
-      "freq_100d": 30,
+      "freq_100d": 29,
       "freq_365d": 95,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 4.3,
       "top_pairs": [
         {
           "number": "77",
@@ -29284,15 +29284,15 @@
       "special_hits": 77,
       "first_seen_date": "2005-10-03",
       "last_seen_date": "2026-12-24",
-      "days_since_last": 2,
+      "days_since_last": 3,
       "max_gap_historical": 32,
       "average_gap": 3.1,
       "freq_30d": 11,
       "freq_60d": 22,
-      "freq_100d": 33,
+      "freq_100d": 32,
       "freq_365d": 113,
       "is_gan": false,
-      "gan_risk_gauge": 6.2,
+      "gan_risk_gauge": 9.4,
       "top_pairs": [
         {
           "number": "60",
@@ -29595,22 +29595,18 @@
       "special_hits": 68,
       "first_seen_date": "2005-10-01",
       "last_seen_date": "2026-12-20",
-      "days_since_last": 6,
+      "days_since_last": 7,
       "max_gap_historical": 34,
       "average_gap": 3.1,
-      "freq_30d": 7,
+      "freq_30d": 6,
       "freq_60d": 14,
       "freq_100d": 23,
-      "freq_365d": 102,
+      "freq_365d": 101,
       "is_gan": false,
-      "gan_risk_gauge": 17.6,
+      "gan_risk_gauge": 20.6,
       "top_pairs": [
         {
           "number": "17",
-          "co_count": 31
-        },
-        {
-          "number": "34",
           "co_count": 30
         },
         {
@@ -29618,11 +29614,15 @@
           "co_count": 30
         },
         {
-          "number": "13",
-          "co_count": 30
+          "number": "34",
+          "co_count": 29
         },
         {
           "number": "32",
+          "co_count": 29
+        },
+        {
+          "number": "13",
           "co_count": 29
         }
       ],
@@ -29895,30 +29895,30 @@
     },
     "96": {
       "number": "96",
-      "total_hits": 2045,
+      "total_hits": 2046,
       "special_hits": 84,
       "first_seen_date": "2005-10-02",
-      "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 28,
       "average_gap": 3.2,
-      "freq_30d": 5,
-      "freq_60d": 15,
-      "freq_100d": 29,
-      "freq_365d": 96,
+      "freq_30d": 6,
+      "freq_60d": 16,
+      "freq_100d": 28,
+      "freq_365d": 97,
       "is_gan": false,
-      "gan_risk_gauge": 10.7,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
         {
           "number": "91",
           "co_count": 29
         },
         {
-          "number": "52",
-          "co_count": 27
+          "number": "08",
+          "co_count": 28
         },
         {
-          "number": "08",
+          "number": "52",
           "co_count": 27
         },
         {
@@ -29952,9 +29952,17 @@
         "2023": 93,
         "2024": 99,
         "2025": 78,
-        "2026": 84
+        "2026": 85
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize3_1"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-23",
           "prizes": [
@@ -30189,14 +30197,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-09-06",
-          "prizes": [
-            "prize3_3"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -30206,15 +30206,15 @@
       "special_hits": 82,
       "first_seen_date": "2005-10-04",
       "last_seen_date": "2026-12-23",
-      "days_since_last": 3,
+      "days_since_last": 4,
       "max_gap_historical": 25,
       "average_gap": 3.2,
       "freq_30d": 16,
-      "freq_60d": 25,
+      "freq_60d": 24,
       "freq_100d": 36,
       "freq_365d": 109,
       "is_gan": false,
-      "gan_risk_gauge": 12.0,
+      "gan_risk_gauge": 16.0,
       "top_pairs": [
         {
           "number": "04",
@@ -30513,28 +30513,20 @@
     },
     "98": {
       "number": "98",
-      "total_hits": 2015,
+      "total_hits": 2016,
       "special_hits": 77,
       "first_seen_date": "2005-10-06",
-      "last_seen_date": "2026-12-25",
-      "days_since_last": 1,
+      "last_seen_date": "2026-12-27",
+      "days_since_last": 0,
       "max_gap_historical": 26,
       "average_gap": 3.3,
-      "freq_30d": 5,
-      "freq_60d": 10,
-      "freq_100d": 19,
+      "freq_30d": 6,
+      "freq_60d": 11,
+      "freq_100d": 20,
       "freq_365d": 87,
       "is_gan": false,
-      "gan_risk_gauge": 3.8,
+      "gan_risk_gauge": 0.0,
       "top_pairs": [
-        {
-          "number": "55",
-          "co_count": 26
-        },
-        {
-          "number": "17",
-          "co_count": 26
-        },
         {
           "number": "56",
           "co_count": 26
@@ -30544,7 +30536,15 @@
           "co_count": 25
         },
         {
+          "number": "55",
+          "co_count": 25
+        },
+        {
           "number": "52",
+          "co_count": 25
+        },
+        {
+          "number": "17",
           "co_count": 25
         }
       ],
@@ -30570,9 +30570,17 @@
         "2023": 75,
         "2024": 95,
         "2025": 76,
-        "2026": 71
+        "2026": 72
       },
       "recent_history": [
+        {
+          "date": "2026-12-27",
+          "prizes": [
+            "prize6_3"
+          ],
+          "hits": 1,
+          "is_special": false
+        },
         {
           "date": "2026-12-25",
           "prizes": [
@@ -30807,14 +30815,6 @@
           ],
           "hits": 1,
           "is_special": false
-        },
-        {
-          "date": "2026-07-21",
-          "prizes": [
-            "prize5_2"
-          ],
-          "hits": 1,
-          "is_special": false
         }
       ]
     },
@@ -30824,15 +30824,15 @@
       "special_hits": 74,
       "first_seen_date": "2005-10-06",
       "last_seen_date": "2026-12-26",
-      "days_since_last": 0,
+      "days_since_last": 1,
       "max_gap_historical": 26,
       "average_gap": 3.2,
-      "freq_30d": 5,
+      "freq_30d": 4,
       "freq_60d": 15,
       "freq_100d": 25,
       "freq_365d": 97,
       "is_gan": false,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.8,
       "top_pairs": [
         {
           "number": "74",
