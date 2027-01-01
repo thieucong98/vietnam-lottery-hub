@@ -1,84 +1,84 @@
 {
   "product": "power_645",
   "metadata": {
-    "latest_date": "2026-12-30",
-    "latest_id": "01608",
-    "total_draws": 1411,
+    "latest_date": "2027-01-01",
+    "latest_id": "01609",
+    "total_draws": 1412,
     "max_number": 45
   },
   "latest_draw": {
-    "date": "2026-12-30",
-    "id": "01608",
+    "date": "2027-01-01",
+    "id": "01609",
     "result": [
-      5,
-      14,
-      29,
-      31,
-      33,
-      39
+      1,
+      3,
+      8,
+      16,
+      19,
+      34
     ],
-    "process_time": "2026-12-30T12:00:07Z"
+    "process_time": "2027-01-01T12:00:08Z"
   },
   "top_gan": [
     {
       "number": "21",
-      "days_since": 26,
+      "days_since": 27,
       "last_date": "2026-10-30",
       "max_gap": 37
     },
     {
       "number": "11",
-      "days_since": 21,
+      "days_since": 22,
       "last_date": "2026-11-11",
       "max_gap": 51
     },
     {
-      "number": "19",
-      "days_since": 20,
-      "last_date": "2026-11-13",
-      "max_gap": 35
-    },
-    {
       "number": "06",
-      "days_since": 18,
+      "days_since": 19,
       "last_date": "2026-11-18",
       "max_gap": 36
     },
     {
       "number": "28",
-      "days_since": 17,
+      "days_since": 18,
       "last_date": "2026-11-20",
       "max_gap": 35
     },
     {
       "number": "18",
-      "days_since": 16,
+      "days_since": 17,
       "last_date": "2026-11-22",
       "max_gap": 35
     },
     {
       "number": "35",
-      "days_since": 14,
+      "days_since": 15,
       "last_date": "2026-11-27",
       "max_gap": 44
     },
     {
       "number": "45",
-      "days_since": 14,
+      "days_since": 15,
       "last_date": "2026-11-27",
       "max_gap": 39
     },
     {
       "number": "04",
-      "days_since": 12,
+      "days_since": 13,
       "last_date": "2026-12-02",
       "max_gap": 40
     },
     {
       "number": "32",
-      "days_since": 11,
+      "days_since": 12,
       "last_date": "2026-12-04",
       "max_gap": 33
+    },
+    {
+      "number": "40",
+      "days_since": 12,
+      "last_date": "2026-12-04",
+      "max_gap": 46
     }
   ],
   "top_frequent": [
@@ -90,7 +90,7 @@
     {
       "number": "10",
       "total_hits": 207,
-      "freq_100d": 10
+      "freq_100d": 9
     },
     {
       "number": "07",
@@ -108,14 +108,14 @@
       "freq_100d": 10
     },
     {
+      "number": "19",
+      "total_hits": 202,
+      "freq_100d": 9
+    },
+    {
       "number": "20",
       "total_hits": 202,
       "freq_100d": 16
-    },
-    {
-      "number": "19",
-      "total_hits": 201,
-      "freq_100d": 8
     },
     {
       "number": "37",
@@ -136,15 +136,15 @@
   "numbers": {
     "01": {
       "number": "01",
-      "total_hits": 187,
-      "days_since_last": 3,
+      "total_hits": 188,
+      "days_since_last": 0,
       "first_seen_date": "2017-10-29",
-      "last_seen_date": "2026-12-23",
+      "last_seen_date": "2027-01-01",
       "max_gap_historical": 60,
       "average_gap": 6.5,
-      "freq_30d": 7,
-      "freq_100d": 12,
-      "gan_risk_gauge": 5.0,
+      "freq_30d": 8,
+      "freq_100d": 13,
+      "gan_risk_gauge": 0.0,
       "yearly_distribution": {
         "2017": 5,
         "2018": 16,
@@ -155,9 +155,22 @@
         "2023": 19,
         "2024": 19,
         "2025": 15,
-        "2026": 20
+        "2026": 20,
+        "2027": 1
       },
       "recent_history": [
+        {
+          "date": "2027-01-01",
+          "id": "01609",
+          "result": [
+            1,
+            3,
+            8,
+            16,
+            19,
+            34
+          ]
+        },
         {
           "date": "2026-12-23",
           "id": "01605",
@@ -445,32 +458,20 @@
             29,
             43
           ]
-        },
-        {
-          "date": "2025-10-15",
-          "id": "01419",
-          "result": [
-            1,
-            6,
-            18,
-            20,
-            29,
-            40
-          ]
         }
       ]
     },
     "02": {
       "number": "02",
       "total_hits": 178,
-      "days_since_last": 5,
+      "days_since_last": 6,
       "first_seen_date": "2017-12-08",
       "last_seen_date": "2026-12-18",
       "max_gap_historical": 47,
       "average_gap": 6.9,
-      "freq_30d": 5,
+      "freq_30d": 4,
       "freq_100d": 14,
-      "gan_risk_gauge": 10.6,
+      "gan_risk_gauge": 12.8,
       "yearly_distribution": {
         "2017": 2,
         "2018": 16,
@@ -788,15 +789,15 @@
     },
     "03": {
       "number": "03",
-      "total_hits": 172,
-      "days_since_last": 8,
+      "total_hits": 173,
+      "days_since_last": 0,
       "first_seen_date": "2017-11-05",
-      "last_seen_date": "2026-12-11",
+      "last_seen_date": "2027-01-01",
       "max_gap_historical": 70,
-      "average_gap": 7.2,
-      "freq_30d": 2,
-      "freq_100d": 16,
-      "gan_risk_gauge": 11.4,
+      "average_gap": 7.1,
+      "freq_30d": 3,
+      "freq_100d": 17,
+      "gan_risk_gauge": 0.0,
       "yearly_distribution": {
         "2017": 4,
         "2018": 19,
@@ -807,9 +808,22 @@
         "2023": 21,
         "2024": 21,
         "2025": 17,
-        "2026": 17
+        "2026": 17,
+        "2027": 1
       },
       "recent_history": [
+        {
+          "date": "2027-01-01",
+          "id": "01609",
+          "result": [
+            1,
+            3,
+            8,
+            16,
+            19,
+            34
+          ]
+        },
         {
           "date": "2026-12-11",
           "id": "01600",
@@ -1097,32 +1111,20 @@
             32,
             40
           ]
-        },
-        {
-          "date": "2025-09-21",
-          "id": "01409",
-          "result": [
-            2,
-            3,
-            6,
-            21,
-            28,
-            38
-          ]
         }
       ]
     },
     "04": {
       "number": "04",
       "total_hits": 196,
-      "days_since_last": 12,
+      "days_since_last": 13,
       "first_seen_date": "2017-10-27",
       "last_seen_date": "2026-12-02",
       "max_gap_historical": 40,
       "average_gap": 6.2,
       "freq_30d": 2,
       "freq_100d": 8,
-      "gan_risk_gauge": 30.0,
+      "gan_risk_gauge": 32.5,
       "yearly_distribution": {
         "2017": 6,
         "2018": 15,
@@ -1441,14 +1443,14 @@
     "05": {
       "number": "05",
       "total_hits": 182,
-      "days_since_last": 0,
+      "days_since_last": 1,
       "first_seen_date": "2017-10-29",
       "last_seen_date": "2026-12-30",
       "max_gap_historical": 40,
       "average_gap": 6.7,
-      "freq_30d": 4,
+      "freq_30d": 3,
       "freq_100d": 8,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.5,
       "yearly_distribution": {
         "2017": 3,
         "2018": 15,
@@ -1767,14 +1769,14 @@
     "06": {
       "number": "06",
       "total_hits": 187,
-      "days_since_last": 18,
+      "days_since_last": 19,
       "first_seen_date": "2017-11-22",
       "last_seen_date": "2026-11-18",
       "max_gap_historical": 36,
       "average_gap": 6.5,
       "freq_30d": 2,
       "freq_100d": 16,
-      "gan_risk_gauge": 50.0,
+      "gan_risk_gauge": 52.8,
       "yearly_distribution": {
         "2017": 1,
         "2018": 29,
@@ -2093,14 +2095,14 @@
     "07": {
       "number": "07",
       "total_hits": 205,
-      "days_since_last": 6,
+      "days_since_last": 7,
       "first_seen_date": "2017-11-03",
       "last_seen_date": "2026-12-16",
       "max_gap_historical": 45,
       "average_gap": 5.9,
       "freq_30d": 4,
       "freq_100d": 11,
-      "gan_risk_gauge": 13.3,
+      "gan_risk_gauge": 15.6,
       "yearly_distribution": {
         "2017": 4,
         "2018": 20,
@@ -2418,15 +2420,15 @@
     },
     "08": {
       "number": "08",
-      "total_hits": 180,
-      "days_since_last": 2,
+      "total_hits": 181,
+      "days_since_last": 0,
       "first_seen_date": "2017-12-03",
-      "last_seen_date": "2026-12-25",
+      "last_seen_date": "2027-01-01",
       "max_gap_historical": 53,
       "average_gap": 6.8,
-      "freq_30d": 3,
+      "freq_30d": 4,
       "freq_100d": 8,
-      "gan_risk_gauge": 3.8,
+      "gan_risk_gauge": 0.0,
       "yearly_distribution": {
         "2017": 3,
         "2018": 20,
@@ -2437,9 +2439,22 @@
         "2023": 21,
         "2024": 21,
         "2025": 25,
-        "2026": 16
+        "2026": 16,
+        "2027": 1
       },
       "recent_history": [
+        {
+          "date": "2027-01-01",
+          "id": "01609",
+          "result": [
+            1,
+            3,
+            8,
+            16,
+            19,
+            34
+          ]
+        },
         {
           "date": "2026-12-25",
           "id": "01606",
@@ -2727,32 +2742,20 @@
             36,
             45
           ]
-        },
-        {
-          "date": "2025-06-25",
-          "id": "01371",
-          "result": [
-            8,
-            10,
-            26,
-            29,
-            35,
-            39
-          ]
         }
       ]
     },
     "09": {
       "number": "09",
       "total_hits": 180,
-      "days_since_last": 8,
+      "days_since_last": 9,
       "first_seen_date": "2017-11-15",
       "last_seen_date": "2026-12-11",
       "max_gap_historical": 51,
       "average_gap": 6.8,
       "freq_30d": 3,
       "freq_100d": 16,
-      "gan_risk_gauge": 15.7,
+      "gan_risk_gauge": 17.6,
       "yearly_distribution": {
         "2017": 6,
         "2018": 15,
@@ -3071,14 +3074,14 @@
     "10": {
       "number": "10",
       "total_hits": 207,
-      "days_since_last": 5,
+      "days_since_last": 6,
       "first_seen_date": "2017-10-27",
       "last_seen_date": "2026-12-18",
       "max_gap_historical": 46,
       "average_gap": 5.8,
       "freq_30d": 3,
-      "freq_100d": 10,
-      "gan_risk_gauge": 10.9,
+      "freq_100d": 9,
+      "gan_risk_gauge": 13.0,
       "yearly_distribution": {
         "2017": 2,
         "2018": 24,
@@ -3397,14 +3400,14 @@
     "11": {
       "number": "11",
       "total_hits": 189,
-      "days_since_last": 21,
+      "days_since_last": 22,
       "first_seen_date": "2017-11-17",
       "last_seen_date": "2026-11-11",
       "max_gap_historical": 51,
       "average_gap": 6.4,
-      "freq_30d": 3,
+      "freq_30d": 2,
       "freq_100d": 12,
-      "gan_risk_gauge": 41.2,
+      "gan_risk_gauge": 43.1,
       "yearly_distribution": {
         "2017": 2,
         "2018": 24,
@@ -3723,14 +3726,14 @@
     "12": {
       "number": "12",
       "total_hits": 171,
-      "days_since_last": 1,
+      "days_since_last": 2,
       "first_seen_date": "2017-10-25",
       "last_seen_date": "2026-12-27",
       "max_gap_historical": 42,
       "average_gap": 7.2,
       "freq_30d": 2,
       "freq_100d": 12,
-      "gan_risk_gauge": 2.4,
+      "gan_risk_gauge": 4.8,
       "yearly_distribution": {
         "2017": 3,
         "2018": 24,
@@ -4049,14 +4052,14 @@
     "13": {
       "number": "13",
       "total_hits": 190,
-      "days_since_last": 4,
+      "days_since_last": 5,
       "first_seen_date": "2017-10-27",
       "last_seen_date": "2026-12-20",
       "max_gap_historical": 29,
       "average_gap": 6.4,
       "freq_30d": 6,
       "freq_100d": 16,
-      "gan_risk_gauge": 13.8,
+      "gan_risk_gauge": 17.2,
       "yearly_distribution": {
         "2017": 6,
         "2018": 16,
@@ -4375,14 +4378,14 @@
     "14": {
       "number": "14",
       "total_hits": 186,
-      "days_since_last": 0,
+      "days_since_last": 1,
       "first_seen_date": "2017-11-19",
       "last_seen_date": "2026-12-30",
       "max_gap_historical": 47,
       "average_gap": 6.6,
       "freq_30d": 8,
       "freq_100d": 19,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.1,
       "yearly_distribution": {
         "2017": 5,
         "2018": 18,
@@ -4701,14 +4704,14 @@
     "15": {
       "number": "15",
       "total_hits": 178,
-      "days_since_last": 7,
+      "days_since_last": 8,
       "first_seen_date": "2017-11-15",
       "last_seen_date": "2026-12-13",
       "max_gap_historical": 34,
       "average_gap": 6.9,
       "freq_30d": 5,
-      "freq_100d": 17,
-      "gan_risk_gauge": 20.6,
+      "freq_100d": 16,
+      "gan_risk_gauge": 23.5,
       "yearly_distribution": {
         "2017": 3,
         "2018": 9,
@@ -5026,15 +5029,15 @@
     },
     "16": {
       "number": "16",
-      "total_hits": 193,
-      "days_since_last": 4,
+      "total_hits": 194,
+      "days_since_last": 0,
       "first_seen_date": "2017-12-17",
-      "last_seen_date": "2026-12-20",
+      "last_seen_date": "2027-01-01",
       "max_gap_historical": 37,
-      "average_gap": 6.3,
-      "freq_30d": 2,
-      "freq_100d": 17,
-      "gan_risk_gauge": 10.8,
+      "average_gap": 6.2,
+      "freq_30d": 3,
+      "freq_100d": 18,
+      "gan_risk_gauge": 0.0,
       "yearly_distribution": {
         "2017": 1,
         "2018": 18,
@@ -5045,9 +5048,22 @@
         "2023": 30,
         "2024": 18,
         "2025": 17,
-        "2026": 28
+        "2026": 28,
+        "2027": 1
       },
       "recent_history": [
+        {
+          "date": "2027-01-01",
+          "id": "01609",
+          "result": [
+            1,
+            3,
+            8,
+            16,
+            19,
+            34
+          ]
+        },
         {
           "date": "2026-12-20",
           "id": "01604",
@@ -5335,32 +5351,20 @@
             44,
             45
           ]
-        },
-        {
-          "date": "2026-02-08",
-          "id": "01469",
-          "result": [
-            6,
-            13,
-            16,
-            20,
-            23,
-            38
-          ]
         }
       ]
     },
     "17": {
       "number": "17",
       "total_hits": 164,
-      "days_since_last": 1,
+      "days_since_last": 2,
       "first_seen_date": "2017-10-25",
       "last_seen_date": "2026-12-27",
       "max_gap_historical": 41,
       "average_gap": 7.6,
       "freq_30d": 3,
       "freq_100d": 12,
-      "gan_risk_gauge": 2.4,
+      "gan_risk_gauge": 4.9,
       "yearly_distribution": {
         "2017": 7,
         "2018": 15,
@@ -5679,14 +5683,14 @@
     "18": {
       "number": "18",
       "total_hits": 186,
-      "days_since_last": 16,
+      "days_since_last": 17,
       "first_seen_date": "2017-11-08",
       "last_seen_date": "2026-11-22",
       "max_gap_historical": 35,
       "average_gap": 6.6,
       "freq_30d": 3,
       "freq_100d": 10,
-      "gan_risk_gauge": 45.7,
+      "gan_risk_gauge": 48.6,
       "yearly_distribution": {
         "2017": 3,
         "2018": 33,
@@ -6004,15 +6008,15 @@
     },
     "19": {
       "number": "19",
-      "total_hits": 201,
-      "days_since_last": 20,
+      "total_hits": 202,
+      "days_since_last": 0,
       "first_seen_date": "2017-11-10",
-      "last_seen_date": "2026-11-13",
+      "last_seen_date": "2027-01-01",
       "max_gap_historical": 35,
       "average_gap": 6.0,
-      "freq_30d": 1,
-      "freq_100d": 8,
-      "gan_risk_gauge": 57.1,
+      "freq_30d": 2,
+      "freq_100d": 9,
+      "gan_risk_gauge": 0.0,
       "yearly_distribution": {
         "2017": 7,
         "2018": 26,
@@ -6023,9 +6027,22 @@
         "2023": 20,
         "2024": 26,
         "2025": 17,
-        "2026": 14
+        "2026": 14,
+        "2027": 1
       },
       "recent_history": [
+        {
+          "date": "2027-01-01",
+          "id": "01609",
+          "result": [
+            1,
+            3,
+            8,
+            16,
+            19,
+            34
+          ]
+        },
         {
           "date": "2026-11-13",
           "id": "01588",
@@ -6313,32 +6330,20 @@
             30,
             36
           ]
-        },
-        {
-          "date": "2025-06-08",
-          "id": "01364",
-          "result": [
-            6,
-            17,
-            18,
-            19,
-            31,
-            37
-          ]
         }
       ]
     },
     "20": {
       "number": "20",
       "total_hits": 202,
-      "days_since_last": 6,
+      "days_since_last": 7,
       "first_seen_date": "2017-11-03",
       "last_seen_date": "2026-12-16",
       "max_gap_historical": 34,
       "average_gap": 6.0,
       "freq_30d": 5,
       "freq_100d": 16,
-      "gan_risk_gauge": 17.6,
+      "gan_risk_gauge": 20.6,
       "yearly_distribution": {
         "2017": 3,
         "2018": 17,
@@ -6657,14 +6662,14 @@
     "21": {
       "number": "21",
       "total_hits": 169,
-      "days_since_last": 26,
+      "days_since_last": 27,
       "first_seen_date": "2017-10-27",
       "last_seen_date": "2026-10-30",
       "max_gap_historical": 37,
       "average_gap": 7.3,
       "freq_30d": 1,
       "freq_100d": 9,
-      "gan_risk_gauge": 70.3,
+      "gan_risk_gauge": 73.0,
       "yearly_distribution": {
         "2017": 3,
         "2018": 12,
@@ -6983,14 +6988,14 @@
     "22": {
       "number": "22",
       "total_hits": 208,
-      "days_since_last": 3,
+      "days_since_last": 4,
       "first_seen_date": "2017-10-27",
       "last_seen_date": "2026-12-23",
       "max_gap_historical": 33,
       "average_gap": 5.8,
-      "freq_30d": 6,
+      "freq_30d": 5,
       "freq_100d": 16,
-      "gan_risk_gauge": 9.1,
+      "gan_risk_gauge": 12.1,
       "yearly_distribution": {
         "2017": 4,
         "2018": 29,
@@ -7309,14 +7314,14 @@
     "23": {
       "number": "23",
       "total_hits": 191,
-      "days_since_last": 3,
+      "days_since_last": 4,
       "first_seen_date": "2017-10-25",
       "last_seen_date": "2026-12-23",
       "max_gap_historical": 33,
       "average_gap": 6.4,
       "freq_30d": 7,
       "freq_100d": 12,
-      "gan_risk_gauge": 9.1,
+      "gan_risk_gauge": 12.1,
       "yearly_distribution": {
         "2017": 5,
         "2018": 18,
@@ -7635,14 +7640,14 @@
     "24": {
       "number": "24",
       "total_hits": 203,
-      "days_since_last": 2,
+      "days_since_last": 3,
       "first_seen_date": "2017-11-08",
       "last_seen_date": "2026-12-25",
       "max_gap_historical": 30,
       "average_gap": 5.9,
       "freq_30d": 3,
       "freq_100d": 10,
-      "gan_risk_gauge": 6.7,
+      "gan_risk_gauge": 10.0,
       "yearly_distribution": {
         "2017": 5,
         "2018": 26,
@@ -7961,14 +7966,14 @@
     "25": {
       "number": "25",
       "total_hits": 183,
-      "days_since_last": 5,
+      "days_since_last": 6,
       "first_seen_date": "2017-10-25",
       "last_seen_date": "2026-12-18",
       "max_gap_historical": 43,
       "average_gap": 6.7,
       "freq_30d": 3,
       "freq_100d": 10,
-      "gan_risk_gauge": 11.6,
+      "gan_risk_gauge": 14.0,
       "yearly_distribution": {
         "2017": 3,
         "2018": 23,
@@ -8287,14 +8292,14 @@
     "26": {
       "number": "26",
       "total_hits": 187,
-      "days_since_last": 10,
+      "days_since_last": 11,
       "first_seen_date": "2017-11-12",
       "last_seen_date": "2026-12-06",
       "max_gap_historical": 38,
       "average_gap": 6.5,
       "freq_30d": 2,
       "freq_100d": 13,
-      "gan_risk_gauge": 26.3,
+      "gan_risk_gauge": 28.9,
       "yearly_distribution": {
         "2017": 4,
         "2018": 27,
@@ -8613,14 +8618,14 @@
     "27": {
       "number": "27",
       "total_hits": 193,
-      "days_since_last": 2,
+      "days_since_last": 3,
       "first_seen_date": "2017-11-15",
       "last_seen_date": "2026-12-25",
       "max_gap_historical": 39,
       "average_gap": 6.3,
       "freq_30d": 4,
       "freq_100d": 17,
-      "gan_risk_gauge": 5.1,
+      "gan_risk_gauge": 7.7,
       "yearly_distribution": {
         "2017": 6,
         "2018": 25,
@@ -8939,14 +8944,14 @@
     "28": {
       "number": "28",
       "total_hits": 199,
-      "days_since_last": 17,
+      "days_since_last": 18,
       "first_seen_date": "2017-10-29",
       "last_seen_date": "2026-11-20",
       "max_gap_historical": 35,
       "average_gap": 6.1,
       "freq_30d": 2,
       "freq_100d": 9,
-      "gan_risk_gauge": 48.6,
+      "gan_risk_gauge": 51.4,
       "yearly_distribution": {
         "2017": 2,
         "2018": 29,
@@ -9265,14 +9270,14 @@
     "29": {
       "number": "29",
       "total_hits": 195,
-      "days_since_last": 0,
+      "days_since_last": 1,
       "first_seen_date": "2017-11-03",
       "last_seen_date": "2026-12-30",
       "max_gap_historical": 33,
       "average_gap": 6.2,
       "freq_30d": 7,
       "freq_100d": 17,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.0,
       "yearly_distribution": {
         "2017": 3,
         "2018": 25,
@@ -9591,14 +9596,14 @@
     "30": {
       "number": "30",
       "total_hits": 198,
-      "days_since_last": 9,
+      "days_since_last": 10,
       "first_seen_date": "2017-11-19",
       "last_seen_date": "2026-12-09",
       "max_gap_historical": 64,
       "average_gap": 6.1,
       "freq_30d": 5,
       "freq_100d": 15,
-      "gan_risk_gauge": 14.1,
+      "gan_risk_gauge": 15.6,
       "yearly_distribution": {
         "2017": 6,
         "2018": 22,
@@ -9917,14 +9922,14 @@
     "31": {
       "number": "31",
       "total_hits": 196,
-      "days_since_last": 0,
+      "days_since_last": 1,
       "first_seen_date": "2017-10-29",
       "last_seen_date": "2026-12-30",
       "max_gap_historical": 30,
       "average_gap": 6.2,
       "freq_30d": 4,
       "freq_100d": 17,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 3.3,
       "yearly_distribution": {
         "2017": 4,
         "2018": 22,
@@ -10243,14 +10248,14 @@
     "32": {
       "number": "32",
       "total_hits": 168,
-      "days_since_last": 11,
+      "days_since_last": 12,
       "first_seen_date": "2017-11-24",
       "last_seen_date": "2026-12-04",
       "max_gap_historical": 33,
       "average_gap": 7.4,
-      "freq_30d": 4,
-      "freq_100d": 12,
-      "gan_risk_gauge": 33.3,
+      "freq_30d": 3,
+      "freq_100d": 11,
+      "gan_risk_gauge": 36.4,
       "yearly_distribution": {
         "2017": 3,
         "2018": 15,
@@ -10569,14 +10574,14 @@
     "33": {
       "number": "33",
       "total_hits": 189,
-      "days_since_last": 0,
+      "days_since_last": 1,
       "first_seen_date": "2017-11-15",
       "last_seen_date": "2026-12-30",
       "max_gap_historical": 36,
       "average_gap": 6.4,
       "freq_30d": 8,
       "freq_100d": 18,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.8,
       "yearly_distribution": {
         "2017": 3,
         "2018": 19,
@@ -10894,15 +10899,15 @@
     },
     "34": {
       "number": "34",
-      "total_hits": 188,
-      "days_since_last": 9,
+      "total_hits": 189,
+      "days_since_last": 0,
       "first_seen_date": "2017-10-25",
-      "last_seen_date": "2026-12-09",
+      "last_seen_date": "2027-01-01",
       "max_gap_historical": 34,
-      "average_gap": 6.5,
-      "freq_30d": 3,
-      "freq_100d": 9,
-      "gan_risk_gauge": 26.5,
+      "average_gap": 6.4,
+      "freq_30d": 4,
+      "freq_100d": 10,
+      "gan_risk_gauge": 0.0,
       "yearly_distribution": {
         "2017": 5,
         "2018": 31,
@@ -10913,9 +10918,22 @@
         "2023": 16,
         "2024": 28,
         "2025": 24,
-        "2026": 14
+        "2026": 14,
+        "2027": 1
       },
       "recent_history": [
+        {
+          "date": "2027-01-01",
+          "id": "01609",
+          "result": [
+            1,
+            3,
+            8,
+            16,
+            19,
+            34
+          ]
+        },
         {
           "date": "2026-12-09",
           "id": "01599",
@@ -11203,32 +11221,20 @@
             26,
             34
           ]
-        },
-        {
-          "date": "2025-07-25",
-          "id": "01384",
-          "result": [
-            20,
-            30,
-            34,
-            35,
-            38,
-            39
-          ]
         }
       ]
     },
     "35": {
       "number": "35",
       "total_hits": 188,
-      "days_since_last": 14,
+      "days_since_last": 15,
       "first_seen_date": "2017-11-10",
       "last_seen_date": "2026-11-27",
       "max_gap_historical": 44,
       "average_gap": 6.5,
       "freq_30d": 1,
-      "freq_100d": 10,
-      "gan_risk_gauge": 31.8,
+      "freq_100d": 9,
+      "gan_risk_gauge": 34.1,
       "yearly_distribution": {
         "2017": 3,
         "2018": 17,
@@ -11547,14 +11553,14 @@
     "36": {
       "number": "36",
       "total_hits": 187,
-      "days_since_last": 3,
+      "days_since_last": 4,
       "first_seen_date": "2017-11-24",
       "last_seen_date": "2026-12-23",
       "max_gap_historical": 33,
       "average_gap": 6.5,
       "freq_30d": 6,
       "freq_100d": 19,
-      "gan_risk_gauge": 9.1,
+      "gan_risk_gauge": 12.1,
       "yearly_distribution": {
         "2017": 2,
         "2018": 19,
@@ -11873,14 +11879,14 @@
     "37": {
       "number": "37",
       "total_hits": 201,
-      "days_since_last": 6,
+      "days_since_last": 7,
       "first_seen_date": "2017-11-12",
       "last_seen_date": "2026-12-16",
       "max_gap_historical": 27,
       "average_gap": 6.0,
       "freq_30d": 3,
       "freq_100d": 13,
-      "gan_risk_gauge": 22.2,
+      "gan_risk_gauge": 25.9,
       "yearly_distribution": {
         "2017": 3,
         "2018": 22,
@@ -12199,14 +12205,14 @@
     "38": {
       "number": "38",
       "total_hits": 169,
-      "days_since_last": 6,
+      "days_since_last": 7,
       "first_seen_date": "2017-10-25",
       "last_seen_date": "2026-12-16",
       "max_gap_historical": 70,
       "average_gap": 7.3,
       "freq_30d": 5,
       "freq_100d": 15,
-      "gan_risk_gauge": 8.6,
+      "gan_risk_gauge": 10.0,
       "yearly_distribution": {
         "2017": 5,
         "2018": 19,
@@ -12525,14 +12531,14 @@
     "39": {
       "number": "39",
       "total_hits": 179,
-      "days_since_last": 0,
+      "days_since_last": 1,
       "first_seen_date": "2017-11-01",
       "last_seen_date": "2026-12-30",
       "max_gap_historical": 38,
       "average_gap": 6.8,
       "freq_30d": 7,
       "freq_100d": 16,
-      "gan_risk_gauge": 0.0,
+      "gan_risk_gauge": 2.6,
       "yearly_distribution": {
         "2017": 5,
         "2018": 19,
@@ -12851,14 +12857,14 @@
     "40": {
       "number": "40",
       "total_hits": 177,
-      "days_since_last": 11,
+      "days_since_last": 12,
       "first_seen_date": "2017-11-08",
       "last_seen_date": "2026-12-04",
       "max_gap_historical": 46,
       "average_gap": 6.9,
-      "freq_30d": 7,
+      "freq_30d": 6,
       "freq_100d": 15,
-      "gan_risk_gauge": 23.9,
+      "gan_risk_gauge": 26.1,
       "yearly_distribution": {
         "2017": 5,
         "2018": 23,
@@ -13177,14 +13183,14 @@
     "41": {
       "number": "41",
       "total_hits": 198,
-      "days_since_last": 1,
+      "days_since_last": 2,
       "first_seen_date": "2017-11-05",
       "last_seen_date": "2026-12-27",
       "max_gap_historical": 40,
       "average_gap": 6.1,
       "freq_30d": 5,
       "freq_100d": 17,
-      "gan_risk_gauge": 2.5,
+      "gan_risk_gauge": 5.0,
       "yearly_distribution": {
         "2017": 5,
         "2018": 19,
@@ -13503,14 +13509,14 @@
     "42": {
       "number": "42",
       "total_hits": 181,
-      "days_since_last": 1,
+      "days_since_last": 2,
       "first_seen_date": "2017-11-01",
       "last_seen_date": "2026-12-27",
       "max_gap_historical": 46,
       "average_gap": 6.8,
       "freq_30d": 3,
       "freq_100d": 7,
-      "gan_risk_gauge": 2.2,
+      "gan_risk_gauge": 4.3,
       "yearly_distribution": {
         "2017": 3,
         "2018": 22,
@@ -13829,14 +13835,14 @@
     "43": {
       "number": "43",
       "total_hits": 188,
-      "days_since_last": 4,
+      "days_since_last": 5,
       "first_seen_date": "2017-11-15",
       "last_seen_date": "2026-12-20",
       "max_gap_historical": 45,
       "average_gap": 6.5,
       "freq_30d": 4,
-      "freq_100d": 15,
-      "gan_risk_gauge": 8.9,
+      "freq_100d": 14,
+      "gan_risk_gauge": 11.1,
       "yearly_distribution": {
         "2017": 5,
         "2018": 16,
@@ -14155,14 +14161,14 @@
     "44": {
       "number": "44",
       "total_hits": 205,
-      "days_since_last": 5,
+      "days_since_last": 6,
       "first_seen_date": "2017-10-29",
       "last_seen_date": "2026-12-18",
       "max_gap_historical": 37,
       "average_gap": 5.9,
       "freq_30d": 4,
       "freq_100d": 16,
-      "gan_risk_gauge": 13.5,
+      "gan_risk_gauge": 16.2,
       "yearly_distribution": {
         "2017": 7,
         "2018": 21,
@@ -14481,14 +14487,14 @@
     "45": {
       "number": "45",
       "total_hits": 192,
-      "days_since_last": 14,
+      "days_since_last": 15,
       "first_seen_date": "2017-10-29",
       "last_seen_date": "2026-11-27",
       "max_gap_historical": 39,
       "average_gap": 6.3,
       "freq_30d": 3,
       "freq_100d": 15,
-      "gan_risk_gauge": 35.9,
+      "gan_risk_gauge": 38.5,
       "yearly_distribution": {
         "2017": 5,
         "2018": 21,
